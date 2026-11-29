@@ -382,15 +382,6 @@
    "channel": "Transmission",
    "category": "Undefined",
    "series": "None"
-  },
-  {
-   "id": 21388,
-   "title": "This Week in Star Citizen",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21388-This-Week-In-Star-Citizen",
-   "date": "2026-10-19T21:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
   }
  ],
  "exec": {
@@ -680,6 +671,6 @@
    }
   ]
  },
- "updated": "2026-11-28T20:06:55+00:00",
- "checked": "2026-11-28T20:06:55+00:00"
+ "updated": "2026-11-29T01:18:42+00:00",
+ "checked": "2026-11-29T01:18:42+00:00"
 }
