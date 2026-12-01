@@ -71,6 +71,20 @@
  ],
  "commlinks": [
   {
+   "id": 21312,
+   "title": "December 2026 Subscriber Promotions",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
+   "date": "2026-12-01T18:20:58+00:00",
+   "approx": true
+  },
+  {
+   "id": 21467,
+   "title": "This Week in Star Citizen - November 30, 2026",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21467-This-Week-In-Star-Citizen",
+   "date": "2026-11-30T12:00:00+00:00",
+   "approx": true
+  },
+  {
    "id": 21391,
    "title": "IAE 2956 Farewell",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21391-IAE-2956-Farewell",
@@ -89,6 +103,55 @@
    "title": "IAE 2956 Finale",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21392-IAE-2956-Finale",
    "date": "2026-11-26T16:01:56+00:00",
+   "approx": true
+  },
+  {
+   "id": 21462,
+   "title": "Star Citizen | Behind the Ships: Gatac Hyūn",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21462-Star-Citizen-Behind-The-Ships-Gatac-Hy-n",
+   "date": "2026-11-24T19:20:58+00:00",
+   "approx": true
+  },
+  {
+   "id": 21448,
+   "title": "Q&A: IAE 2956 New Ships",
+   "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships",
+   "date": "2026-11-24T19:20:58+00:00",
+   "approx": true
+  },
+  {
+   "id": 21397,
+   "title": "IAE 2956 Aopoa",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21397-IAE-2956-Aopoa",
+   "date": "2026-11-24T19:20:58+00:00",
+   "approx": true
+  },
+  {
+   "id": 21396,
+   "title": "IAE 2956 Banu",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21396-IAE-2956-Banu",
+   "date": "2026-11-24T19:20:58+00:00",
+   "approx": true
+  },
+  {
+   "id": 21395,
+   "title": "IAE 2956 Esperia",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21395-IAE-2956-Esperia",
+   "date": "2026-11-24T19:20:58+00:00",
+   "approx": true
+  },
+  {
+   "id": 21394,
+   "title": "IAE 2956 Gatac Manufacture",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21394-IAE-2956-Gatac-Manufacture",
+   "date": "2026-11-24T19:20:58+00:00",
+   "approx": true
+  },
+  {
+   "id": 21349,
+   "title": "Gatac Hyūn - Wealth in Opportunity",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21349-Gatac-Hy-n",
+   "date": "2026-11-24T19:20:58+00:00",
    "approx": true
   },
   {
@@ -169,55 +232,6 @@
    "approx": true
   },
   {
-   "id": 21462,
-   "title": "Star Citizen | Behind the Ships: Gatac Hyūn",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21462-Star-Citizen-Behind-The-Ships-Gatac-Hy-n",
-   "date": "2026-11-21T15:58:39+00:00",
-   "approx": true
-  },
-  {
-   "id": 21448,
-   "title": "Q&A: IAE 2956 New Ships",
-   "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships",
-   "date": "2026-11-21T15:58:39+00:00",
-   "approx": true
-  },
-  {
-   "id": 21397,
-   "title": "IAE 2956 Aopoa",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21397-IAE-2956-Aopoa",
-   "date": "2026-11-21T15:58:39+00:00",
-   "approx": true
-  },
-  {
-   "id": 21396,
-   "title": "IAE 2956 Banu",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21396-IAE-2956-Banu",
-   "date": "2026-11-21T15:58:39+00:00",
-   "approx": true
-  },
-  {
-   "id": 21395,
-   "title": "IAE 2956 Esperia",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21395-IAE-2956-Esperia",
-   "date": "2026-11-21T15:58:39+00:00",
-   "approx": true
-  },
-  {
-   "id": 21394,
-   "title": "IAE 2956 Gatac Manufacture",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21394-IAE-2956-Gatac-Manufacture",
-   "date": "2026-11-21T15:58:39+00:00",
-   "approx": true
-  },
-  {
-   "id": 21349,
-   "title": "Gatac Hyūn - Wealth in Opportunity",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21349-Gatac-Hy-n",
-   "date": "2026-11-21T15:58:39+00:00",
-   "approx": true
-  },
-  {
    "id": 21407,
    "title": "IAE 2956 Drake Interplanetary",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21407-IAE-2956-Drake-Interplanetary",
@@ -256,13 +270,6 @@
    "id": 21410,
    "title": "IAE 2956 Anvil Aerospace",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21410-IAE-2956-Anvil-Aerospace",
-   "date": "2026-11-18T23:38:25+00:00",
-   "approx": true
-  },
-  {
-   "id": 21348,
-   "title": "Anvil Liberator - Load Up Your Loadout",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21348-Anvil-Liberator",
    "date": "2026-11-18T23:38:25+00:00",
    "approx": true
   },
@@ -316,13 +323,6 @@
    "channel": "Transmission",
    "category": "Undefined",
    "series": "None"
-  },
-  {
-   "id": 21467,
-   "title": "This Week in Star Citizen - November 2, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21467-This-Week-In-Star-Citizen",
-   "date": "2026-11-02T12:00:00+00:00",
-   "approx": true
   },
   {
    "id": 21427,
@@ -646,6 +646,6 @@
    }
   ]
  },
- "updated": "2026-12-01T02:09:18+00:00",
- "checked": "2026-12-01T02:09:18+00:00"
+ "updated": "2026-12-01T19:21:00+00:00",
+ "checked": "2026-12-01T19:21:00+00:00"
 }
