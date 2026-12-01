@@ -92,6 +92,13 @@
    "approx": true
   },
   {
+   "id": 21398,
+   "title": "IAE 2956 Aegis Dynamics",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21398-IAE-2956-Aegis-Dynamics",
+   "date": "2026-11-24T02:09:17+00:00",
+   "approx": true
+  },
+  {
    "id": 21459,
    "title": "This Week in Star Citizen - November 23, 2026",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21459-This-Week-In-Star-Citizen",
@@ -225,13 +232,6 @@
    "approx": true
   },
   {
-   "id": 21398,
-   "title": "IAE 2956 Aegis Dynamics",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21398-IAE-2956-Aegis-Dynamics",
-   "date": "2026-11-20T16:07:25+00:00",
-   "approx": true
-  },
-  {
    "id": 21409,
    "title": "IAE 2956 Crusader Industries",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21409-IAE-2956-Crusader-Industries",
@@ -271,13 +271,6 @@
    "title": "Roadmap Roundup - November 18, 2026",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21455-Roadmap-Roundup-November-18-2026",
    "date": "2026-11-18T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21411,
-   "title": "IAE 2956 Origin Jumpworks",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21411-IAE-2956-Origin-Jumpworks",
-   "date": "2026-11-17T21:13:38+00:00",
    "approx": true
   },
   {
@@ -325,6 +318,13 @@
    "series": "None"
   },
   {
+   "id": 21467,
+   "title": "This Week in Star Citizen - November 2, 2026",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21467-This-Week-In-Star-Citizen",
+   "date": "2026-11-02T12:00:00+00:00",
+   "approx": true
+  },
+  {
    "id": 21427,
    "title": "Jump Point Now Available!",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21427-Jump-Point-Now-Available",
@@ -357,31 +357,6 @@
    "src": "Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/updates-to-pledge-gifting-faq",
    "date": "2026-10-27T15:43:00+00:00"
-  },
-  {
-   "id": 21390,
-   "title": "Roadmap Roundup - October 21, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21390-Roadmap-Roundup-October-21-2026",
-   "date": "2026-10-21T19:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Lore",
-   "series": "Roadmap Roundup"
-  },
-  {
-   "id": 9571353,
-   "title": "Day of the Vara 2956",
-   "src": "Spectrum",
-   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/day-of-the-vara-2956",
-   "date": "2026-10-21T16:00:00+00:00"
-  },
-  {
-   "id": 21337,
-   "title": "Day of the Vara 2956 | Star Citizen",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21337-Day-Of-The-Vara-2956",
-   "date": "2026-10-21T16:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
   }
  ],
  "exec": {
@@ -671,6 +646,6 @@
    }
   ]
  },
- "updated": "2026-11-29T19:15:16+00:00",
- "checked": "2026-11-30T11:38:58+00:00"
+ "updated": "2026-12-01T02:09:18+00:00",
+ "checked": "2026-12-01T02:09:18+00:00"
 }
