@@ -3157,5 +3157,95 @@
   "sku": 19627,
   "title": "Standard Edition",
   "old": 185
+ },
+ {
+  "d": "2026-12-02",
+  "id": 49,
+  "name": "Constellation Mk IV Phoenix",
+  "k": "sku-",
+  "sku": 19319,
+  "title": "Standard Edition",
+  "old": 350
+ },
+ {
+  "d": "2026-12-02",
+  "id": 224,
+  "name": "Liberator",
+  "k": "sku+",
+  "sku": 19766,
+  "title": "Warbond Edition",
+  "new": 525
+ },
+ {
+  "d": "2026-12-02",
+  "id": 224,
+  "name": "Liberator",
+  "k": "sku-",
+  "sku": 19765,
+  "title": "Warbond Edition",
+  "old": 525
+ },
+ {
+  "d": "2026-12-02",
+  "id": 244,
+  "name": "Galaxy",
+  "k": "sku+",
+  "sku": 19834,
+  "title": "Warbond Edition",
+  "new": 360
+ },
+ {
+  "d": "2026-12-02",
+  "id": 244,
+  "name": "Galaxy",
+  "k": "sku-",
+  "sku": 19829,
+  "title": "Warbond Edition",
+  "old": 360
+ },
+ {
+  "d": "2026-12-02",
+  "id": 325,
+  "name": "Constellation Mk V Centaurus",
+  "k": "sku-",
+  "sku": 19671,
+  "title": "Warbond Edition",
+  "old": 275
+ },
+ {
+  "d": "2026-12-02",
+  "id": 329,
+  "name": "Marauder",
+  "k": "sku+",
+  "sku": 19759,
+  "title": "Warbond Edition",
+  "new": 135
+ },
+ {
+  "d": "2026-12-02",
+  "id": 329,
+  "name": "Marauder",
+  "k": "sku-",
+  "sku": 19758,
+  "title": "Warbond Edition",
+  "old": 135
+ },
+ {
+  "d": "2026-12-02",
+  "id": 330,
+  "name": "Hyūn",
+  "k": "sku+",
+  "sku": 19910,
+  "title": "Warbond Edition",
+  "new": 200
+ },
+ {
+  "d": "2026-12-02",
+  "id": 330,
+  "name": "Hyūn",
+  "k": "sku-",
+  "sku": 19909,
+  "title": "Warbond Edition",
+  "old": 200
  }
 ]

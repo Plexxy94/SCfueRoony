@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T19:31:45+00:00",
+ "checked": "2026-12-02T03:07:50+00:00",
  "threads": 17,
  "errors": [],
  "hits": [
@@ -50,31 +50,19 @@
    "ccu": 125,
    "value": 200,
    "saving": 75,
-   "new": false
+   "new": true
   },
   {
    "ship": "Galaxy",
    "mfr": "Roberts Space Industries",
    "msrp": 400,
    "wb": 360,
-   "from": "Constellation Mk IV Phoenix",
-   "from_msrp": 350,
-   "ccu": 10,
-   "value": 50,
+   "from": "Constellation Mk IV Aquila",
+   "from_msrp": 315,
+   "ccu": 45,
+   "value": 85,
    "saving": 40,
-   "new": false
-  },
-  {
-   "ship": "Constellation Mk V Centaurus",
-   "mfr": "Roberts Space Industries",
-   "msrp": 300,
-   "wb": 275,
-   "from": "Meteor",
-   "from_msrp": 260,
-   "ccu": 15,
-   "value": 40,
-   "saving": 25,
-   "new": false
+   "new": true
   },
   {
    "ship": "Hyūn",
@@ -86,7 +74,7 @@
    "ccu": 25,
    "value": 45,
    "saving": 20,
-   "new": false
+   "new": true
   },
   {
    "ship": "Marauder",
@@ -98,7 +86,7 @@
    "ccu": 10,
    "value": 25,
    "saving": 15,
-   "new": false
+   "new": true
   }
  ]
 }
