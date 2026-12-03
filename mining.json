@@ -1131,12 +1131,16 @@
     ],
     [
      10000,
-     "HUR-L4"
+     "TDD Orison"
     ]
    ]
   },
   "aluminum": {
    "ref": [
+    [
+     4500,
+     "Terra Gateway (Stanton)"
+    ],
     [
      3800,
      "TDD Area 18"
@@ -1152,10 +1156,6 @@
     [
      3800,
      "TDD Orison"
-    ],
-    [
-     3700,
-     "Port Tressler"
     ]
    ]
   },
@@ -1187,14 +1187,6 @@
    "ref": [
     [
      22000,
-     "HUR-L1"
-    ],
-    [
-     22000,
-     "HUR-L4"
-    ],
-    [
-     22000,
      "HUR-L5"
     ],
     [
@@ -1204,11 +1196,23 @@
     [
      20000,
      "TDD Area 18"
+    ],
+    [
+     20000,
+     "TDD New Babbage"
+    ],
+    [
+     20000,
+     "CBD Lorville"
     ]
    ]
   },
   "bexalite": {
    "ref": [
+    [
+     31000,
+     "Sacren's Plot"
+    ],
     [
      30000,
      "Rod's Fuel"
@@ -1224,10 +1228,6 @@
     [
      30000,
      "Dudley & Daughters"
-    ],
-    [
-     30000,
-     "Canard View"
     ]
    ]
   },
@@ -1264,24 +1264,24 @@
   "copper": {
    "ref": [
     [
+     4700,
+     "Rod's Fuel"
+    ],
+    [
      4400,
      "Stanton Gateway (Pyro)"
+    ],
+    [
+     4200,
+     "Terra Gateway (Stanton)"
     ],
     [
      4200,
      "Rat's Nest"
     ],
     [
-     3900,
-     "Baijini Point"
-    ],
-    [
      3700,
      "TDD Area 18"
-    ],
-    [
-     3700,
-     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1311,27 +1311,23 @@
     ],
     [
      3900,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3800,
      "Everus Harbor"
     ],
     [
      3700,
      "TDD Area 18"
-    ],
-    [
-     3700,
-     "TDD New Babbage"
     ]
    ]
   },
   "diamond": {
    "ref": [
     [
-     8200,
-     "Rod's Fuel"
-    ],
-    [
-     7700,
-     "TDD New Babbage"
+     9700,
+     "HUR-L1"
     ],
     [
      7700,
@@ -1344,6 +1340,10 @@
     [
      7700,
      "Rappel"
+    ],
+    [
+     7700,
+     "Dunboro"
     ]
    ]
   },
@@ -1374,7 +1374,7 @@
   "hephaestanite": {
    "ref": [
     [
-     5400,
+     5300,
      "TDD New Babbage"
     ],
     [
@@ -1414,8 +1414,8 @@
      "Dudley & Daughters"
     ],
     [
-     3500,
-     "PSS Theta"
+     3400,
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1457,10 +1457,6 @@
     ],
     [
      8700,
-     "TDD New Babbage"
-    ],
-    [
-     8700,
      "Ruin Station"
     ],
     [
@@ -1470,6 +1466,10 @@
     [
      8700,
      "Patch City"
+    ],
+    [
+     8700,
+     "Starlight Service"
     ]
    ]
   },
@@ -1533,20 +1533,24 @@
     ],
     [
      5500,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
+     5500,
      "Stanton Gateway (Nyx)"
     ],
     [
      4700,
      "Seraphim"
-    ],
-    [
-     4700,
-     "Pyro Gateway (Stanton)"
     ]
    ]
   },
   "riccite": {
    "ref": [
+    [
+     91000,
+     "ArcCorp 141"
+    ],
     [
      84000,
      "Ashland"
@@ -1562,10 +1566,6 @@
     [
      74000,
      "Sacren's Plot"
-    ],
-    [
-     72000,
-     "ArcCorp 141"
     ]
    ]
   },
@@ -1616,6 +1616,10 @@
   "silicon": {
    "ref": [
     [
+     3100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      2900,
      "Patch City"
     ],
@@ -1630,10 +1634,6 @@
     [
      2400,
      "Seraphim"
-    ],
-    [
-     2400,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1665,10 +1665,6 @@
    "ref": [
     [
      28000,
-     "TDD New Babbage"
-    ],
-    [
-     28000,
      "TDD Orison"
     ],
     [
@@ -1678,6 +1674,10 @@
     [
      27000,
      "TDD Area 18"
+    ],
+    [
+     27000,
+     "TDD New Babbage"
     ],
     [
      27000,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-02T16:08:45+00:00"
+ "updated": "2026-12-03T18:12:23+00:00"
 }
