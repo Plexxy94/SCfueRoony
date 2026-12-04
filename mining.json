@@ -1118,6 +1118,10 @@
      "Rod's Fuel"
     ],
     [
+     11000,
+     "ARC-L3"
+    ],
+    [
      10000,
      "TDD Area 18"
     ],
@@ -1128,18 +1132,14 @@
     [
      10000,
      "CBD Lorville"
-    ],
-    [
-     10000,
-     "TDD Orison"
     ]
    ]
   },
   "aluminum": {
    "ref": [
     [
-     4500,
-     "Terra Gateway (Stanton)"
+     4000,
+     "Dudley & Daughters"
     ],
     [
      3800,
@@ -1268,16 +1268,16 @@
      "Rod's Fuel"
     ],
     [
-     4400,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
      4200,
      "Terra Gateway (Stanton)"
     ],
     [
      4200,
      "Rat's Nest"
+    ],
+    [
+     3800,
+     "Stanton Gateway (Pyro)"
     ],
     [
      3700,
@@ -1310,16 +1310,16 @@
      "Orbituary"
     ],
     [
-     3900,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3800,
      "Everus Harbor"
     ],
     [
      3700,
      "TDD Area 18"
+    ],
+    [
+     3700,
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1665,10 +1665,6 @@
    "ref": [
     [
      28000,
-     "TDD Orison"
-    ],
-    [
-     28000,
      "Levski"
     ],
     [
@@ -1682,6 +1678,10 @@
     [
      27000,
      "CBD Lorville"
+    ],
+    [
+     27000,
+     "TDD Orison"
     ]
    ]
   },
@@ -1712,10 +1712,6 @@
   "titanium": {
    "ref": [
     [
-     8500,
-     "ARC-L3"
-    ],
-    [
      8300,
      "TDD Area 18"
     ],
@@ -1730,6 +1726,10 @@
     [
      8300,
      "Ruin Station"
+    ],
+    [
+     8300,
+     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-03T18:12:23+00:00"
+ "updated": "2026-12-04T09:42:50+00:00"
 }
