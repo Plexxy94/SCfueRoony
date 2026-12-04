@@ -19,6 +19,16 @@
  },
  "videos": [
   {
+   "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
+   "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
+   "date": "2026-12-04T17:01:35+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0",
+   "url": "https://www.youtube.com/watch?v=78nAhnbLvns",
+   "date": "2026-12-04T16:10:18+00:00"
+  },
+  {
    "title": "Star Citizen | Gatac Hyūn - Ambience",
    "url": "https://www.youtube.com/shorts/p9wzzgpZFgs",
    "date": "2026-11-28T18:00:37+00:00"
@@ -57,19 +67,16 @@
    "title": "Star Citizen | IAE 2956 - Finale Week",
    "url": "https://www.youtube.com/shorts/QaR2bkumjkE",
    "date": "2026-11-23T16:04:26+00:00"
-  },
-  {
-   "title": "Star Citizen | Galactic Gear Highlight",
-   "url": "https://www.youtube.com/shorts/A8r97Lu825M",
-   "date": "2026-11-22T18:00:43+00:00"
-  },
-  {
-   "title": "Star Citizen | Best In Show - IAE 2956",
-   "url": "https://www.youtube.com/shorts/hqWiBPFA380",
-   "date": "2026-11-22T16:05:24+00:00"
   }
  ],
  "commlinks": [
+  {
+   "id": 21478,
+   "title": "Behind the Ships - Ground Vehicles in Alpha 5.0",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21478-Behind-The-Ships",
+   "date": "2026-12-04T16:06:01+00:00",
+   "approx": true
+  },
   {
    "id": 21470,
    "title": "Twitch Drops: Luminalia 2956",
@@ -128,8 +135,8 @@
   },
   {
    "id": 21462,
-   "title": "Star Citizen | Behind the Ships: Gatac Hyūn",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21462-Star-Citizen-Behind-The-Ships-Gatac-Hy-n",
+   "title": "Behind the Ships - Gatac Hyūn",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21462-Behind-The-Ships",
    "date": "2026-11-24T19:20:58+00:00",
    "approx": true
   },
@@ -257,13 +264,6 @@
    "title": "Drake Marauder - Welcome to the Gun Show",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder",
    "date": "2026-11-20T19:58:33+00:00",
-   "approx": true
-  },
-  {
-   "id": 21409,
-   "title": "IAE 2956 Crusader Industries",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21409-IAE-2956-Crusader-Industries",
-   "date": "2026-11-19T19:01:56+00:00",
    "approx": true
   },
   {
@@ -646,6 +646,6 @@
    }
   ]
  },
- "updated": "2026-12-04T09:42:49+00:00",
- "checked": "2026-12-04T09:42:49+00:00"
+ "updated": "2026-12-04T19:06:01+00:00",
+ "checked": "2026-12-04T19:06:01+00:00"
 }

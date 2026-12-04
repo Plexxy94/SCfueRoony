@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4300,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      4000,
      "Dudley & Daughters"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "CBD Lorville"
-    ],
-    [
-     3800,
-     "TDD Orison"
     ]
    ]
   },
@@ -1269,10 +1269,6 @@
     ],
     [
      4200,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     4200,
      "Rat's Nest"
     ],
     [
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD Area 18"
+    ],
+    [
+     3700,
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1311,15 +1311,15 @@
     ],
     [
      3800,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3800,
      "Everus Harbor"
     ],
     [
      3700,
      "TDD Area 18"
-    ],
-    [
-     3700,
-     "TDD New Babbage"
     ]
    ]
   },
@@ -1403,6 +1403,10 @@
     ],
     [
      3600,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3600,
      "Rod's Fuel"
     ],
     [
@@ -1412,10 +1416,6 @@
     [
      3600,
      "Dudley & Daughters"
-    ],
-    [
-     3400,
-     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1452,10 +1452,6 @@
   "laranite": {
    "ref": [
     [
-     9700,
-     "Dudley & Daughters"
-    ],
-    [
      8700,
      "Ruin Station"
     ],
@@ -1470,6 +1466,10 @@
     [
      8700,
      "Starlight Service"
+    ],
+    [
+     8700,
+     "Endgame"
     ]
    ]
   },
@@ -1529,10 +1529,6 @@
     ],
     [
      5500,
-     "Nyx Gateway (Stanton)"
-    ],
-    [
-     5500,
      "Pyro Gateway (Stanton)"
     ],
     [
@@ -1542,6 +1538,10 @@
     [
      4700,
      "Seraphim"
+    ],
+    [
+     4600,
+     "Patch City"
     ]
    ]
   },
@@ -1616,10 +1616,6 @@
   "silicon": {
    "ref": [
     [
-     3100,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      2900,
      "Patch City"
     ],
@@ -1634,6 +1630,10 @@
     [
      2400,
      "Seraphim"
+    ],
+    [
+     2400,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1642,10 +1642,6 @@
     [
      150000,
      "Deakins Research"
-    ],
-    [
-     150000,
-     "Nyx Gateway (Pyro)"
     ],
     [
      140000,
@@ -1658,6 +1654,10 @@
     [
      140000,
      "TDD New Babbage"
+    ],
+    [
+     140000,
+     "Rayari Kaltag"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-04T09:42:50+00:00"
+ "updated": "2026-12-04T19:06:05+00:00"
 }
