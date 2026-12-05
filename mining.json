@@ -1114,14 +1114,6 @@
   "agricium": {
    "ref": [
     [
-     11000,
-     "Rod's Fuel"
-    ],
-    [
-     11000,
-     "ARC-L3"
-    ],
-    [
      10000,
      "TDD Area 18"
     ],
@@ -1132,15 +1124,19 @@
     [
      10000,
      "CBD Lorville"
+    ],
+    [
+     10000,
+     "Rod's Fuel"
+    ],
+    [
+     10000,
+     "HUR-L4"
     ]
    ]
   },
   "aluminum": {
    "ref": [
-    [
-     4300,
-     "Terra Gateway (Stanton)"
-    ],
     [
      4000,
      "Dudley & Daughters"
@@ -1156,6 +1152,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "TDD Orison"
     ]
    ]
   },
@@ -1187,7 +1187,11 @@
    "ref": [
     [
      22000,
-     "HUR-L5"
+     "Rod's Fuel"
+    ],
+    [
+     22000,
+     "HUR-L4"
     ],
     [
      21000,
@@ -1200,10 +1204,6 @@
     [
      20000,
      "TDD New Babbage"
-    ],
-    [
-     20000,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1223,11 +1223,11 @@
     ],
     [
      30000,
-     "Patch City"
+     "Jackson's Swap"
     ],
     [
      30000,
-     "Jackson's Swap"
+     "Dudley & Daughters"
     ]
    ]
   },
@@ -1264,8 +1264,8 @@
   "copper": {
    "ref": [
     [
-     4700,
-     "Rod's Fuel"
+     4600,
+     "Terra Gateway (Stanton)"
     ],
     [
      4400,
@@ -1277,11 +1277,11 @@
     ],
     [
      3900,
-     "Baijini Point"
+     "Pyro Gateway (Stanton)"
     ],
     [
-     3700,
-     "TDD Area 18"
+     3900,
+     "Baijini Point"
     ]
    ],
    "raw": [
@@ -1303,14 +1303,14 @@
    "ref": [
     [
      4400,
-     "Orbituary"
-    ],
-    [
-     4100,
      "Rod's Fuel"
     ],
     [
-     3800,
+     4400,
+     "Orbituary"
+    ],
+    [
+     3900,
      "Terra Gateway (Stanton)"
     ],
     [
@@ -1330,6 +1330,10 @@
      "HUR-L1"
     ],
     [
+     8100,
+     "Rod's Fuel"
+    ],
+    [
      7700,
      "CBD Lorville"
     ],
@@ -1340,10 +1344,6 @@
     [
      7700,
      "Rappel"
-    ],
-    [
-     7700,
-     "Dunboro"
     ]
    ]
   },
@@ -1403,10 +1403,6 @@
     ],
     [
      3600,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     3600,
      "Rod's Fuel"
     ],
     [
@@ -1416,6 +1412,10 @@
     [
      3600,
      "Dudley & Daughters"
+    ],
+    [
+     3500,
+     "Nyx Gateway (Stanton)"
     ]
    ],
    "raw": [
@@ -1452,20 +1452,20 @@
   "laranite": {
    "ref": [
     [
+     9300,
+     "Rod's Fuel"
+    ],
+    [
      9249,
      "CRU-L1"
     ],
     [
      8700,
+     "TDD Area 18"
+    ],
+    [
+     8700,
      "Ruin Station"
-    ],
-    [
-     8700,
-     "Rod's Fuel"
-    ],
-    [
-     8700,
-     "Patch City"
     ],
     [
      8700,
@@ -1525,6 +1525,10 @@
    "ref": [
     [
      5500,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
+     5500,
      "Stanton Gateway (Nyx)"
     ],
     [
@@ -1532,16 +1536,12 @@
      "Stanton Gateway (Pyro)"
     ],
     [
+     5300,
+     "Nyx Gateway (Stanton)"
+    ],
+    [
      4700,
      "Seraphim"
-    ],
-    [
-     4600,
-     "Patch City"
-    ],
-    [
-     4400,
-     "TDD Area 18"
     ]
    ]
   },
@@ -1616,8 +1616,8 @@
   "silicon": {
    "ref": [
     [
-     2900,
-     "Patch City"
+     3100,
+     "Terra Gateway (Stanton)"
     ],
     [
      2600,
@@ -1716,6 +1716,10 @@
      "Starlight Service"
     ],
     [
+     8400,
+     "ARC-L3"
+    ],
+    [
      8300,
      "TDD Area 18"
     ],
@@ -1726,10 +1730,6 @@
     [
      8300,
      "CBD Lorville"
-    ],
-    [
-     8300,
-     "Ruin Station"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-05T10:44:20+00:00"
+ "updated": "2026-12-05T19:16:10+00:00"
 }
