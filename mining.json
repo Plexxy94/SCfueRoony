@@ -1210,6 +1210,10 @@
   "bexalite": {
    "ref": [
     [
+     32000,
+     "The Golden Riviera"
+    ],
+    [
      31000,
      "Sacren's Plot"
     ],
@@ -1224,10 +1228,6 @@
     [
      30000,
      "Jackson's Swap"
-    ],
-    [
-     30000,
-     "Dudley & Daughters"
     ]
    ]
   },
@@ -1268,12 +1268,12 @@
      "Rod's Fuel"
     ],
     [
-     4200,
-     "Rat's Nest"
+     4400,
+     "Stanton Gateway (Pyro)"
     ],
     [
-     3800,
-     "Stanton Gateway (Pyro)"
+     4200,
+     "Rat's Nest"
     ],
     [
      3700,
@@ -1378,10 +1378,6 @@
      "TDD New Babbage"
     ],
     [
-     5100,
-     "MIC-L5"
-    ],
-    [
      4800,
      "TDD Area 18"
     ],
@@ -1392,6 +1388,10 @@
     [
      4800,
      "CRU-L4"
+    ],
+    [
+     4800,
+     "MIC-L5"
     ]
    ]
   },
@@ -1525,15 +1525,15 @@
    "ref": [
     [
      5500,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
-     5500,
      "Pyro Gateway (Stanton)"
     ],
     [
      5500,
      "Stanton Gateway (Nyx)"
+    ],
+    [
+     5400,
+     "Stanton Gateway (Pyro)"
     ],
     [
      4700,
@@ -1712,6 +1712,10 @@
   "titanium": {
    "ref": [
     [
+     9200,
+     "Starlight Service"
+    ],
+    [
      8300,
      "TDD Area 18"
     ],
@@ -1726,10 +1730,6 @@
     [
      8300,
      "Ruin Station"
-    ],
-    [
-     8300,
-     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-04T19:06:05+00:00"
+ "updated": "2026-12-05T01:49:19+00:00"
 }
