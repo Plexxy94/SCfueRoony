@@ -1276,12 +1276,12 @@
      "Rat's Nest"
     ],
     [
-     3700,
-     "TDD Area 18"
+     3900,
+     "Baijini Point"
     ],
     [
      3700,
-     "TDD New Babbage"
+     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1302,12 +1302,12 @@
   "corundum": {
    "ref": [
     [
-     4100,
-     "Rod's Fuel"
+     4400,
+     "Orbituary"
     ],
     [
-     4000,
-     "Orbituary"
+     4100,
+     "Rod's Fuel"
     ],
     [
      3800,
@@ -1452,6 +1452,10 @@
   "laranite": {
    "ref": [
     [
+     9249,
+     "CRU-L1"
+    ],
+    [
      8700,
      "Ruin Station"
     ],
@@ -1466,10 +1470,6 @@
     [
      8700,
      "Starlight Service"
-    ],
-    [
-     8700,
-     "Endgame"
     ]
    ]
   },
@@ -1525,10 +1525,6 @@
    "ref": [
     [
      5500,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
-     5500,
      "Stanton Gateway (Nyx)"
     ],
     [
@@ -1542,6 +1538,10 @@
     [
      4600,
      "Patch City"
+    ],
+    [
+     4400,
+     "TDD Area 18"
     ]
    ]
   },
@@ -1712,7 +1712,7 @@
   "titanium": {
    "ref": [
     [
-     9200,
+     9100,
      "Starlight Service"
     ],
     [
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-05T01:49:19+00:00"
+ "updated": "2026-12-05T10:44:20+00:00"
 }
