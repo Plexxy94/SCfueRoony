@@ -1114,6 +1114,10 @@
   "agricium": {
    "ref": [
     [
+     11000,
+     "Rod's Fuel"
+    ],
+    [
      10000,
      "TDD Area 18"
     ],
@@ -1124,10 +1128,6 @@
     [
      10000,
      "CBD Lorville"
-    ],
-    [
-     10000,
-     "Rod's Fuel"
     ],
     [
      10000,
@@ -1155,7 +1155,7 @@
     ],
     [
      3800,
-     "TDD Orison"
+     "Terra Gateway (Stanton)"
     ]
    ]
   },
@@ -1187,11 +1187,11 @@
    "ref": [
     [
      22000,
-     "Rod's Fuel"
+     "HUR-L4"
     ],
     [
-     22000,
-     "HUR-L4"
+     21000,
+     "Rod's Fuel"
     ],
     [
      21000,
@@ -1264,10 +1264,6 @@
   "copper": {
    "ref": [
     [
-     4600,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      4400,
      "Stanton Gateway (Pyro)"
     ],
@@ -1276,12 +1272,16 @@
      "Rat's Nest"
     ],
     [
-     3900,
-     "Pyro Gateway (Stanton)"
+     4000,
+     "Rod's Fuel"
     ],
     [
      3900,
      "Baijini Point"
+    ],
+    [
+     3800,
+     "Pyro Gateway (Stanton)"
     ]
    ],
    "raw": [
@@ -1310,16 +1310,16 @@
      "Orbituary"
     ],
     [
-     3900,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3800,
      "Everus Harbor"
     ],
     [
      3700,
      "TDD Area 18"
+    ],
+    [
+     3700,
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1328,10 +1328,6 @@
     [
      9700,
      "HUR-L1"
-    ],
-    [
-     8100,
-     "Rod's Fuel"
     ],
     [
      7700,
@@ -1344,6 +1340,10 @@
     [
      7700,
      "Rappel"
+    ],
+    [
+     7700,
+     "Dunboro"
     ]
    ]
   },
@@ -1387,11 +1387,11 @@
     ],
     [
      4800,
-     "CRU-L4"
+     "MIC-L5"
     ],
     [
      4800,
-     "MIC-L5"
+     "TDD Orison"
     ]
    ]
   },
@@ -1403,10 +1403,6 @@
     ],
     [
      3600,
-     "Rod's Fuel"
-    ],
-    [
-     3600,
      "Megumi"
     ],
     [
@@ -1415,7 +1411,11 @@
     ],
     [
      3500,
-     "Nyx Gateway (Stanton)"
+     "Rod's Fuel"
+    ],
+    [
+     3400,
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1452,14 +1452,6 @@
   "laranite": {
    "ref": [
     [
-     9300,
-     "Rod's Fuel"
-    ],
-    [
-     9249,
-     "CRU-L1"
-    ],
-    [
      8700,
      "TDD Area 18"
     ],
@@ -1470,6 +1462,14 @@
     [
      8700,
      "Starlight Service"
+    ],
+    [
+     8700,
+     "Endgame"
+    ],
+    [
+     8700,
+     "Gaslight"
     ]
    ]
   },
@@ -1505,6 +1505,10 @@
     ],
     [
      170000,
+     "ArcCorp 141"
+    ],
+    [
+     170000,
      "Fallow Field"
     ],
     [
@@ -1514,10 +1518,6 @@
     [
      160000,
      "Ashland"
-    ],
-    [
-     160000,
-     "The Golden Riviera"
     ]
    ]
   },
@@ -1536,7 +1536,7 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     5300,
+     5400,
      "Nyx Gateway (Stanton)"
     ],
     [
@@ -1548,16 +1548,12 @@
   "riccite": {
    "ref": [
     [
-     91000,
+     88000,
      "ArcCorp 141"
     ],
     [
      84000,
      "Ashland"
-    ],
-    [
-     81000,
-     "ArcCorp 157"
     ],
     [
      74000,
@@ -1566,6 +1562,10 @@
     [
      74000,
      "Sacren's Plot"
+    ],
+    [
+     71000,
+     "Levski"
     ]
    ]
   },
@@ -1592,7 +1592,7 @@
   "savrilium": {
    "ref": [
     [
-     150000,
+     155520,
      "The Golden Riviera"
     ],
     [
@@ -1616,10 +1616,6 @@
   "silicon": {
    "ref": [
     [
-     3100,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      2600,
      "Gaslight"
     ],
@@ -1634,6 +1630,10 @@
     [
      2400,
      "CBD Lorville"
+    ],
+    [
+     2400,
+     "TDD Area 18"
     ]
    ]
   },
@@ -1716,10 +1716,6 @@
      "Starlight Service"
     ],
     [
-     8400,
-     "ARC-L3"
-    ],
-    [
      8300,
      "TDD Area 18"
     ],
@@ -1730,6 +1726,10 @@
     [
      8300,
      "CBD Lorville"
+    ],
+    [
+     8300,
+     "Ruin Station"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-05T19:16:10+00:00"
+ "updated": "2026-12-06T01:01:35+00:00"
 }
