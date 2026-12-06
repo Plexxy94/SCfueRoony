@@ -1131,7 +1131,7 @@
     ],
     [
      10000,
-     "HUR-L4"
+     "ARC-L3"
     ]
    ]
   },
@@ -1139,7 +1139,11 @@
    "ref": [
     [
      4600,
-     "Port Tressler"
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     4200,
+     "Everus Harbor"
     ],
     [
      3800,
@@ -1152,10 +1156,6 @@
     [
      3800,
      "CBD Lorville"
-    ],
-    [
-     3800,
-     "Terra Gateway (Stanton)"
     ]
    ]
   },
@@ -1280,8 +1280,8 @@
      "Baijini Point"
     ],
     [
-     3800,
-     "Pyro Gateway (Stanton)"
+     3700,
+     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1310,8 +1310,8 @@
      "Orbituary"
     ],
     [
-     3800,
-     "Everus Harbor"
+     4100,
+     "Terra Gateway (Stanton)"
     ],
     [
      3700,
@@ -1325,10 +1325,6 @@
   },
   "diamond": {
    "ref": [
-    [
-     9700,
-     "HUR-L1"
-    ],
     [
      7700,
      "CBD Lorville"
@@ -1344,6 +1340,10 @@
     [
      7700,
      "Dunboro"
+    ],
+    [
+     7700,
+     "TDD Orison"
     ]
    ]
   },
@@ -1398,6 +1398,10 @@
   "iron": {
    "ref": [
     [
+     3900,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3600,
      "Megumi"
     ],
@@ -1407,15 +1411,11 @@
     ],
     [
      3500,
+     "Nyx Gateway (Stanton)"
+    ],
+    [
+     3500,
      "Rod's Fuel"
-    ],
-    [
-     3400,
-     "TDD New Babbage"
-    ],
-    [
-     3400,
-     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1457,11 +1457,11 @@
     ],
     [
      8900,
-     "Stanton Gateway (Nyx)"
+     "TDD Area 18"
     ],
     [
-     8700,
-     "TDD Area 18"
+     8900,
+     "CBD Lorville"
     ],
     [
      8700,
@@ -1524,24 +1524,24 @@
   "quartz": {
    "ref": [
     [
-     5500,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
      5400,
      "Stanton Gateway (Pyro)"
     ],
     [
-     5400,
-     "Nyx Gateway (Stanton)"
+     5000,
+     "Pyro Gateway (Stanton)"
     ],
     [
      4700,
-     "Seraphim"
+     "Nyx Gateway (Stanton)"
     ],
     [
      4600,
      "Patch City"
+    ],
+    [
+     4400,
+     "TDD Area 18"
     ]
    ]
   },
@@ -1616,6 +1616,14 @@
   "silicon": {
    "ref": [
     [
+     3100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     2800,
+     "Patch City"
+    ],
+    [
      2600,
      "Gaslight"
     ],
@@ -1626,14 +1634,6 @@
     [
      2400,
      "Seraphim"
-    ],
-    [
-     2400,
-     "CBD Lorville"
-    ],
-    [
-     2400,
-     "TDD Area 18"
     ]
    ]
   },
@@ -1653,16 +1653,20 @@
     ],
     [
      140000,
-     "TDD Area 18"
+     "TDD New Babbage"
     ],
     [
      140000,
-     "TDD New Babbage"
+     "Rayari Kaltag"
     ]
    ]
   },
   "taranite": {
    "ref": [
+    [
+     29000,
+     "TDD Orison"
+    ],
     [
      28000,
      "Levski"
@@ -1678,10 +1682,6 @@
     [
      27000,
      "CBD Lorville"
-    ],
-    [
-     27000,
-     "TDD Orison"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-06T08:53:34+00:00"
+ "updated": "2026-12-06T17:54:20+00:00"
 }

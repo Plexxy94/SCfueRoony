@@ -106,6 +106,13 @@
    "approx": true
   },
   {
+   "id": 21392,
+   "title": "IAE 2956 Finale",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21392-IAE-2956-Finale",
+   "date": "2026-11-29T17:54:15+00:00",
+   "approx": true
+  },
+  {
    "id": 21391,
    "title": "IAE 2956 Farewell",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21391-IAE-2956-Farewell",
@@ -117,13 +124,6 @@
    "title": "10 From the Community - Professional Pursuits",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21466-10-From-The-Community",
    "date": "2026-11-27T15:58:33+00:00",
-   "approx": true
-  },
-  {
-   "id": 21392,
-   "title": "IAE 2956 Finale",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21392-IAE-2956-Finale",
-   "date": "2026-11-26T16:01:56+00:00",
    "approx": true
   },
   {
@@ -350,13 +350,6 @@
    "channel": "Transmission",
    "category": "Undefined",
    "series": "None"
-  },
-  {
-   "id": 9574653,
-   "title": "Updates to Pledge Gifting - FAQ",
-   "src": "Spectrum",
-   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/updates-to-pledge-gifting-faq",
-   "date": "2026-10-27T15:43:00+00:00"
   }
  ],
  "exec": {
@@ -646,6 +639,6 @@
    }
   ]
  },
- "updated": "2026-12-04T19:06:01+00:00",
- "checked": "2026-12-06T08:53:32+00:00"
+ "updated": "2026-12-06T17:54:18+00:00",
+ "checked": "2026-12-06T17:54:18+00:00"
 }
