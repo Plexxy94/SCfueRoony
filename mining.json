@@ -1138,8 +1138,8 @@
   "aluminum": {
    "ref": [
     [
-     4000,
-     "Dudley & Daughters"
+     4600,
+     "Port Tressler"
     ],
     [
      3800,
@@ -1187,6 +1187,10 @@
    "ref": [
     [
      22000,
+     "HUR-L1"
+    ],
+    [
+     22000,
      "HUR-L4"
     ],
     [
@@ -1200,10 +1204,6 @@
     [
      20000,
      "TDD Area 18"
-    ],
-    [
-     20000,
-     "TDD New Babbage"
     ]
    ]
   },
@@ -1223,11 +1223,11 @@
     ],
     [
      30000,
-     "Jackson's Swap"
+     "Patch City"
     ],
     [
      30000,
-     "Dudley & Daughters"
+     "Jackson's Swap"
     ]
    ]
   },
@@ -1398,10 +1398,6 @@
   "iron": {
    "ref": [
     [
-     3900,
-     "Gaslight"
-    ],
-    [
      3600,
      "Megumi"
     ],
@@ -1416,6 +1412,10 @@
     [
      3400,
      "TDD New Babbage"
+    ],
+    [
+     3400,
+     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1452,24 +1452,24 @@
   "laranite": {
    "ref": [
     [
+     9200,
+     "Dudley & Daughters"
+    ],
+    [
+     8900,
+     "Stanton Gateway (Nyx)"
+    ],
+    [
      8700,
      "TDD Area 18"
     ],
     [
      8700,
-     "Ruin Station"
-    ],
-    [
-     8700,
-     "Starlight Service"
+     "Patch City"
     ],
     [
      8700,
      "Endgame"
-    ],
-    [
-     8700,
-     "Gaslight"
     ]
    ]
   },
@@ -1528,10 +1528,6 @@
      "Pyro Gateway (Stanton)"
     ],
     [
-     5500,
-     "Stanton Gateway (Nyx)"
-    ],
-    [
      5400,
      "Stanton Gateway (Pyro)"
     ],
@@ -1542,6 +1538,10 @@
     [
      4700,
      "Seraphim"
+    ],
+    [
+     4600,
+     "Patch City"
     ]
    ]
   },
@@ -1644,6 +1644,10 @@
      "Deakins Research"
     ],
     [
+     150000,
+     "Levski"
+    ],
+    [
      140000,
      "CBD Lorville"
     ],
@@ -1654,10 +1658,6 @@
     [
      140000,
      "TDD New Babbage"
-    ],
-    [
-     140000,
-     "Rayari Kaltag"
     ]
    ]
   },
@@ -1712,10 +1712,6 @@
   "titanium": {
    "ref": [
     [
-     9100,
-     "Starlight Service"
-    ],
-    [
      8300,
      "TDD Area 18"
     ],
@@ -1730,6 +1726,10 @@
     [
      8300,
      "Ruin Station"
+    ],
+    [
+     8300,
+     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-06T01:01:35+00:00"
+ "updated": "2026-12-06T08:53:34+00:00"
 }
