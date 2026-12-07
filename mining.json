@@ -1272,16 +1272,16 @@
      "Stanton Gateway (Pyro)"
     ],
     [
+     4300,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
      4200,
      "Rat's Nest"
     ],
     [
      4000,
      "Rod's Fuel"
-    ],
-    [
-     3900,
-     "Baijini Point"
     ]
    ],
    "raw": [
@@ -1306,7 +1306,7 @@
      "Rod's Fuel"
     ],
     [
-     4400,
+     3900,
      "Orbituary"
     ],
     [
@@ -1465,11 +1465,11 @@
     ],
     [
      8700,
-     "Patch City"
+     "Ruin Station"
     ],
     [
      8700,
-     "Endgame"
+     "Patch City"
     ]
    ]
   },
@@ -1528,29 +1528,25 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     5200,
-     "Nyx Gateway (Stanton)"
+     4700,
+     "Pyro Gateway (Stanton)"
     ],
     [
      4600,
      "Patch City"
     ],
     [
-     4500,
-     "Pyro Gateway (Stanton)"
+     4400,
+     "TDD Area 18"
     ],
     [
      4400,
-     "TDD Area 18"
+     "TDD New Babbage"
     ]
    ]
   },
   "riccite": {
    "ref": [
-    [
-     88000,
-     "ArcCorp 141"
-    ],
     [
      84000,
      "Ashland"
@@ -1566,6 +1562,10 @@
     [
      71000,
      "Levski"
+    ],
+    [
+     67000,
+     "Rod's Fuel"
     ]
    ]
   },
@@ -1644,10 +1644,6 @@
      "Deakins Research"
     ],
     [
-     150000,
-     "Levski"
-    ],
-    [
      140000,
      "CBD Lorville"
     ],
@@ -1658,6 +1654,10 @@
     [
      140000,
      "Rayari Kaltag"
+    ],
+    [
+     140000,
+     "Terra Mills"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-07T00:16:08+00:00"
+ "updated": "2026-12-07T08:33:11+00:00"
 }
