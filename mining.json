@@ -1118,6 +1118,10 @@
      "Rod's Fuel"
     ],
     [
+     11000,
+     "ARC-L3"
+    ],
+    [
      10000,
      "TDD Area 18"
     ],
@@ -1128,15 +1132,15 @@
     [
      10000,
      "CBD Lorville"
-    ],
-    [
-     10000,
-     "ARC-L3"
     ]
    ]
   },
   "aluminum": {
    "ref": [
+    [
+     4600,
+     "Port Tressler"
+    ],
     [
      4200,
      "Everus Harbor"
@@ -1152,10 +1156,6 @@
     [
      3800,
      "CBD Lorville"
-    ],
-    [
-     3800,
-     "Port Tressler"
     ]
    ]
   },
@@ -1190,10 +1190,6 @@
      "HUR-L1"
     ],
     [
-     22000,
-     "HUR-L4"
-    ],
-    [
      21000,
      "Rod's Fuel"
     ],
@@ -1204,18 +1200,22 @@
     [
      20000,
      "TDD Area 18"
+    ],
+    [
+     20000,
+     "TDD New Babbage"
     ]
    ]
   },
   "bexalite": {
    "ref": [
     [
-     32000,
-     "The Golden Riviera"
+     35000,
+     "Sacren's Plot"
     ],
     [
-     31000,
-     "Sacren's Plot"
+     32000,
+     "The Golden Riviera"
     ],
     [
      30000,
@@ -1264,14 +1264,6 @@
   "copper": {
    "ref": [
     [
-     4400,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     4400,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
      4300,
      "Pyro Gateway (Stanton)"
     ],
@@ -1282,6 +1274,14 @@
     [
      4000,
      "Rod's Fuel"
+    ],
+    [
+     3900,
+     "Baijini Point"
+    ],
+    [
+     3700,
+     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1306,6 +1306,10 @@
      "Rod's Fuel"
     ],
     [
+     4100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3900,
      "Orbituary"
     ],
@@ -1316,15 +1320,15 @@
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "CBD Lorville"
     ]
    ]
   },
   "diamond": {
    "ref": [
+    [
+     7700,
+     "TDD New Babbage"
+    ],
     [
      7700,
      "CBD Lorville"
@@ -1340,10 +1344,6 @@
     [
      7700,
      "Dunboro"
-    ],
-    [
-     7700,
-     "TDD Orison"
     ]
    ]
   },
@@ -1374,10 +1374,6 @@
   "hephaestanite": {
    "ref": [
     [
-     5300,
-     "TDD New Babbage"
-    ],
-    [
      4800,
      "TDD Area 18"
     ],
@@ -1392,6 +1388,10 @@
     [
      4800,
      "TDD Orison"
+    ],
+    [
+     4800,
+     "CRU-L1"
     ]
    ]
   },
@@ -1400,6 +1400,10 @@
     [
      3900,
      "Endgame"
+    ],
+    [
+     3800,
+     "Gaslight"
     ],
     [
      3600,
@@ -1412,10 +1416,6 @@
     [
      3500,
      "Rod's Fuel"
-    ],
-    [
-     3500,
-     "PSS Alpha"
     ]
    ],
    "raw": [
@@ -1524,12 +1524,16 @@
   "quartz": {
    "ref": [
     [
-     5400,
+     5500,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
+     4900,
      "Stanton Gateway (Pyro)"
     ],
     [
      4700,
-     "Pyro Gateway (Stanton)"
+     "Seraphim"
     ],
     [
      4600,
@@ -1538,10 +1542,6 @@
     [
      4400,
      "TDD Area 18"
-    ],
-    [
-     4400,
-     "TDD New Babbage"
     ]
    ]
   },
@@ -1669,15 +1669,15 @@
     ],
     [
      28000,
+     "TDD New Babbage"
+    ],
+    [
+     28000,
      "Levski"
     ],
     [
      27000,
      "TDD Area 18"
-    ],
-    [
-     27000,
-     "TDD New Babbage"
     ],
     [
      27000,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-07T08:33:11+00:00"
+ "updated": "2026-12-07T22:54:39+00:00"
 }

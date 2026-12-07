@@ -99,6 +99,20 @@
    "approx": true
   },
   {
+   "id": 21466,
+   "title": "10 From the Community - Professional Pursuits",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21466-10-From-The-Community",
+   "date": "2026-11-30T22:54:37+00:00",
+   "approx": true
+  },
+  {
+   "id": 21391,
+   "title": "IAE 2956 Farewell",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21391-IAE-2956-Farewell",
+   "date": "2026-11-30T22:54:37+00:00",
+   "approx": true
+  },
+  {
    "id": 21467,
    "title": "This Week in Star Citizen - November 30, 2026",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21467-This-Week-In-Star-Citizen",
@@ -110,20 +124,6 @@
    "title": "IAE 2956 Finale",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21392-IAE-2956-Finale",
    "date": "2026-11-29T17:54:15+00:00",
-   "approx": true
-  },
-  {
-   "id": 21391,
-   "title": "IAE 2956 Farewell",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21391-IAE-2956-Farewell",
-   "date": "2026-11-27T19:42:28+00:00",
-   "approx": true
-  },
-  {
-   "id": 21466,
-   "title": "10 From the Community - Professional Pursuits",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21466-10-From-The-Community",
-   "date": "2026-11-27T15:58:33+00:00",
    "approx": true
   },
   {
@@ -639,6 +639,6 @@
    }
   ]
  },
- "updated": "2026-12-06T17:54:18+00:00",
- "checked": "2026-12-07T08:33:09+00:00"
+ "updated": "2026-12-07T22:54:39+00:00",
+ "checked": "2026-12-07T22:54:39+00:00"
 }
