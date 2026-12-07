@@ -1138,10 +1138,6 @@
   "aluminum": {
    "ref": [
     [
-     4600,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      4200,
      "Everus Harbor"
     ],
@@ -1156,6 +1152,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "Port Tressler"
     ]
    ]
   },
@@ -1227,7 +1227,7 @@
     ],
     [
      30000,
-     "Jackson's Swap"
+     "Endgame"
     ]
    ]
   },
@@ -1265,6 +1265,10 @@
    "ref": [
     [
      4400,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     4400,
      "Stanton Gateway (Pyro)"
     ],
     [
@@ -1278,10 +1282,6 @@
     [
      3900,
      "Baijini Point"
-    ],
-    [
-     3700,
-     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1310,16 +1310,16 @@
      "Orbituary"
     ],
     [
-     4100,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1399,7 +1399,7 @@
    "ref": [
     [
      3900,
-     "Terra Gateway (Stanton)"
+     "Endgame"
     ],
     [
      3600,
@@ -1411,11 +1411,11 @@
     ],
     [
      3500,
-     "Nyx Gateway (Stanton)"
+     "Rod's Fuel"
     ],
     [
      3500,
-     "Rod's Fuel"
+     "PSS Alpha"
     ]
    ],
    "raw": [
@@ -1528,16 +1528,16 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     5000,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
-     4700,
+     5200,
      "Nyx Gateway (Stanton)"
     ],
     [
      4600,
      "Patch City"
+    ],
+    [
+     4500,
+     "Pyro Gateway (Stanton)"
     ],
     [
      4400,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-06T17:54:20+00:00"
+ "updated": "2026-12-07T00:16:08+00:00"
 }
