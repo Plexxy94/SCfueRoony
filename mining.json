@@ -1114,8 +1114,8 @@
   "agricium": {
    "ref": [
     [
-     11000,
-     "Rod's Fuel"
+     12000,
+     "ARC-L4"
     ],
     [
      11000,
@@ -1138,12 +1138,8 @@
   "aluminum": {
    "ref": [
     [
-     4600,
-     "Port Tressler"
-    ],
-    [
-     4200,
-     "Everus Harbor"
+     4300,
+     "Terra Gateway (Stanton)"
     ],
     [
      3800,
@@ -1156,6 +1152,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "TDD Orison"
     ]
    ]
   },
@@ -1186,6 +1186,10 @@
   "beryl": {
    "ref": [
     [
+     23000,
+     "HUR-L3"
+    ],
+    [
      22000,
      "HUR-L1"
     ],
@@ -1200,10 +1204,6 @@
     [
      20000,
      "TDD Area 18"
-    ],
-    [
-     20000,
-     "TDD New Babbage"
     ]
    ]
   },
@@ -1264,16 +1264,12 @@
   "copper": {
    "ref": [
     [
-     4300,
-     "Pyro Gateway (Stanton)"
+     4700,
+     "Terra Gateway (Stanton)"
     ],
     [
      4200,
      "Rat's Nest"
-    ],
-    [
-     4000,
-     "Rod's Fuel"
     ],
     [
      3900,
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD Area 18"
+    ],
+    [
+     3700,
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1303,10 +1303,6 @@
    "ref": [
     [
      4400,
-     "Rod's Fuel"
-    ],
-    [
-     4400,
      "Orbituary"
     ],
     [
@@ -1314,17 +1310,25 @@
      "Terra Gateway (Stanton)"
     ],
     [
-     3700,
-     "TDD Area 18"
+     4100,
+     "Everus Harbor"
+    ],
+    [
+     4000,
+     "Rod's Fuel"
     ],
     [
      3700,
-     "TDD New Babbage"
+     "TDD Area 18"
     ]
    ]
   },
   "diamond": {
    "ref": [
+    [
+     8200,
+     "Rod's Fuel"
+    ],
     [
      7700,
      "TDD New Babbage"
@@ -1340,10 +1344,6 @@
     [
      7700,
      "Rappel"
-    ],
-    [
-     7700,
-     "Dunboro"
     ]
    ]
   },
@@ -1383,15 +1383,15 @@
     ],
     [
      4800,
-     "MIC-L5"
-    ],
-    [
-     4800,
      "TDD Orison"
     ],
     [
      4800,
      "CRU-L1"
+    ],
+    [
+     4800,
+     "ARC-L4"
     ]
    ]
   },
@@ -1407,15 +1407,15 @@
     ],
     [
      3600,
+     "Rod's Fuel"
+    ],
+    [
+     3600,
      "Megumi"
     ],
     [
      3600,
      "Dudley & Daughters"
-    ],
-    [
-     3500,
-     "Rod's Fuel"
     ]
    ],
    "raw": [
@@ -1452,12 +1452,12 @@
   "laranite": {
    "ref": [
     [
-     9200,
-     "Dudley & Daughters"
+     9700,
+     "Rod's Fuel"
     ],
     [
-     8900,
-     "TDD Area 18"
+     9200,
+     "Dudley & Daughters"
     ],
     [
      8900,
@@ -1524,10 +1524,6 @@
   "quartz": {
    "ref": [
     [
-     5500,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
      4900,
      "Stanton Gateway (Pyro)"
     ],
@@ -1542,11 +1538,19 @@
     [
      4400,
      "TDD Area 18"
+    ],
+    [
+     4400,
+     "TDD New Babbage"
     ]
    ]
   },
   "riccite": {
    "ref": [
+    [
+     89000,
+     "ArcCorp 157"
+    ],
     [
      84000,
      "Ashland"
@@ -1562,10 +1566,6 @@
     [
      71000,
      "Levski"
-    ],
-    [
-     67000,
-     "Rod's Fuel"
     ]
    ]
   },
@@ -1616,10 +1616,6 @@
   "silicon": {
    "ref": [
     [
-     3100,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      2800,
      "Patch City"
     ],
@@ -1634,6 +1630,10 @@
     [
      2400,
      "Seraphim"
+    ],
+    [
+     2400,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1649,24 +1649,20 @@
     ],
     [
      140000,
+     "TDD Area 18"
+    ],
+    [
+     140000,
      "TDD New Babbage"
     ],
     [
      140000,
      "Rayari Kaltag"
-    ],
-    [
-     140000,
-     "Terra Mills"
     ]
    ]
   },
   "taranite": {
    "ref": [
-    [
-     29000,
-     "TDD Orison"
-    ],
     [
      28000,
      "TDD New Babbage"
@@ -1682,6 +1678,10 @@
     [
      27000,
      "CBD Lorville"
+    ],
+    [
+     27000,
+     "TDD Orison"
     ]
    ]
   },
@@ -1693,11 +1693,11 @@
     ],
     [
      4500,
-     "Baijini Point"
+     "Port Tressler"
     ],
     [
-     4500,
-     "Port Tressler"
+     4400,
+     "Baijini Point"
     ],
     [
      4300,
@@ -1711,6 +1711,10 @@
   },
   "titanium": {
    "ref": [
+    [
+     9200,
+     "Starlight Service"
+    ],
     [
      8300,
      "TDD Area 18"
@@ -1726,10 +1730,6 @@
     [
      8300,
      "Ruin Station"
-    ],
-    [
-     8300,
-     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-08T08:14:02+00:00"
+ "updated": "2026-12-08T20:30:27+00:00"
 }

@@ -19,6 +19,11 @@
  },
  "videos": [
   {
+   "title": "Star Citizen | December 2026 Monthly Bundle",
+   "url": "https://www.youtube.com/shorts/CVdk7MUNu7E",
+   "date": "2026-12-08T16:04:25+00:00"
+  },
+  {
    "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
    "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
    "date": "2026-12-04T17:01:35+00:00"
@@ -62,14 +67,16 @@
    "title": "Star Citizen | IAE 2956 Store Bundle & Deals",
    "url": "https://www.youtube.com/shorts/FuRcxJs1M7A",
    "date": "2026-11-23T18:02:01+00:00"
-  },
-  {
-   "title": "Star Citizen | IAE 2956 - Finale Week",
-   "url": "https://www.youtube.com/shorts/QaR2bkumjkE",
-   "date": "2026-11-23T16:04:26+00:00"
   }
  ],
  "commlinks": [
+  {
+   "id": 20943,
+   "title": "Monthly Store Bundle 2026",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/20943-Monthly-Store-Bundle-2026",
+   "date": "2026-12-08T16:30:23+00:00",
+   "approx": true
+  },
   {
    "id": 21481,
    "title": "This Week in Star Citizen - December 7, 2026",
@@ -278,13 +285,6 @@
    "title": "Roadmap Roundup - November 18, 2026",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21455-Roadmap-Roundup-November-18-2026",
    "date": "2026-11-18T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21454,
-   "title": "This Week in Star Citizen - November 16, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21454-This-Week-In-Star-Citizen",
-   "date": "2026-11-16T12:00:00+00:00",
    "approx": true
   },
   {
@@ -639,6 +639,6 @@
    }
   ]
  },
- "updated": "2026-12-08T08:14:01+00:00",
- "checked": "2026-12-08T08:14:01+00:00"
+ "updated": "2026-12-08T20:30:24+00:00",
+ "checked": "2026-12-08T20:30:24+00:00"
 }
