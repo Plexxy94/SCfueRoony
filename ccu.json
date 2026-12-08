@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T19:56:37+00:00",
+ "checked": "2026-12-08T18:49:59+00:00",
  "threads": 17,
  "errors": [],
  "hits": [
@@ -69,10 +69,10 @@
    "mfr": "Gatac Manufacture",
    "msrp": 220,
    "wb": 200,
-   "from": "F7C Hornet Mk II",
-   "from_msrp": 175,
-   "ccu": 25,
-   "value": 45,
+   "from": "Sabre Comet",
+   "from_msrp": 185,
+   "ccu": 15,
+   "value": 35,
    "saving": 20,
    "new": false
   },

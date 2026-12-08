@@ -3247,5 +3247,59 @@
   "sku": 19909,
   "title": "Warbond Edition",
   "old": 200
+ },
+ {
+  "d": "2026-12-08",
+  "id": 98,
+  "name": "Sabre",
+  "k": "sku+",
+  "sku": 17741,
+  "title": "Standard Edition",
+  "new": 175
+ },
+ {
+  "d": "2026-12-08",
+  "id": 120,
+  "name": "Sabre Comet",
+  "k": "sku+",
+  "sku": 13067,
+  "title": "Standard Edition",
+  "new": 185
+ },
+ {
+  "d": "2026-12-08",
+  "id": 267,
+  "name": "Sabre Firebird",
+  "k": "sku+",
+  "sku": 16994,
+  "title": "Standard Edition",
+  "new": 185
+ },
+ {
+  "d": "2026-12-08",
+  "id": 276,
+  "name": "Sabre Peregrine",
+  "k": "sku+",
+  "sku": 17141,
+  "title": "Standard Edition",
+  "new": 185
+ },
+ {
+  "d": "2026-12-08",
+  "id": 301,
+  "name": "Meteor",
+  "k": "sku-",
+  "sku": 18334,
+  "title": "Standard Edition",
+  "old": 260
+ },
+ {
+  "d": "2026-12-08",
+  "id": 328,
+  "name": "Sabre Raven EX",
+  "k": "sku+",
+  "sku": 19627,
+  "title": "Standard Edition",
+  "new": 185
  }
 ]
