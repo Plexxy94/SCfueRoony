@@ -71,6 +71,13 @@
  ],
  "commlinks": [
   {
+   "id": 21481,
+   "title": "This Week in Star Citizen - December 7, 2026",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21481-This-Week-In-Star-Citizen",
+   "date": "2026-12-07T12:00:00+00:00",
+   "approx": true
+  },
+  {
    "id": 21478,
    "title": "Behind the Ships - Ground Vehicles in Alpha 5.0",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21478-Behind-The-Ships",
@@ -264,13 +271,6 @@
    "title": "Drake Marauder - Welcome to the Gun Show",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder",
    "date": "2026-11-20T19:58:33+00:00",
-   "approx": true
-  },
-  {
-   "id": 21408,
-   "title": "IAE 2956 Tumbril Land Systems",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21408-IAE-2956-Tumbril-Land-Systems",
-   "date": "2026-11-19T19:01:56+00:00",
    "approx": true
   },
   {
@@ -639,6 +639,6 @@
    }
   ]
  },
- "updated": "2026-12-07T22:54:39+00:00",
- "checked": "2026-12-07T22:54:39+00:00"
+ "updated": "2026-12-08T08:14:01+00:00",
+ "checked": "2026-12-08T08:14:01+00:00"
 }
