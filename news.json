@@ -17,6 +17,58 @@
   ],
   "url": "https://status.robertsspaceindustries.com/"
  },
+ "videos": [
+  {
+   "title": "Star Citizen | December 2026 Monthly Bundle",
+   "url": "https://www.youtube.com/shorts/CVdk7MUNu7E",
+   "date": "2026-12-08T16:04:25+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
+   "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
+   "date": "2026-12-04T17:01:35+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0",
+   "url": "https://www.youtube.com/watch?v=78nAhnbLvns",
+   "date": "2026-12-04T16:10:18+00:00"
+  },
+  {
+   "title": "Star Citizen | Gatac Hyūn - Ambience",
+   "url": "https://www.youtube.com/shorts/p9wzzgpZFgs",
+   "date": "2026-11-28T18:00:37+00:00"
+  },
+  {
+   "title": "Star Citizen | IAE2956 - See You Next Time",
+   "url": "https://www.youtube.com/shorts/xPOIizvcNS4",
+   "date": "2026-11-27T20:30:33+00:00"
+  },
+  {
+   "title": "Star Citizen | 10 From the Community: Professional Pursuits",
+   "url": "https://www.youtube.com/watch?v=Tho2qES1ZJ0",
+   "date": "2026-11-27T16:01:53+00:00"
+  },
+  {
+   "title": "Star Citizen | Drake Marauder - Galactic Gear",
+   "url": "https://www.youtube.com/shorts/fhqAFPXPVlc",
+   "date": "2026-11-27T16:01:22+00:00"
+  },
+  {
+   "title": "Star Citizen | Anvil Liberator - Galactic Gear",
+   "url": "https://www.youtube.com/shorts/u3jNivUlsDU",
+   "date": "2026-11-26T20:01:32+00:00"
+  },
+  {
+   "title": "Star Citizen | RSI Galaxy - Galactic Gear",
+   "url": "https://www.youtube.com/shorts/oFTXeEU-8D8",
+   "date": "2026-11-25T16:01:57+00:00"
+  },
+  {
+   "title": "Star Citizen | IAE 2956 Store Bundle & Deals",
+   "url": "https://www.youtube.com/shorts/FuRcxJs1M7A",
+   "date": "2026-11-23T18:02:01+00:00"
+  }
+ ],
  "commlinks": [
   {
    "id": 20943,
@@ -268,33 +320,6 @@
    "title": "This Week in Star Citizen",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21431-This-Week-In-Star-Citizen",
    "date": "2026-11-02T20:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
-  },
-  {
-   "id": 21427,
-   "title": "Jump Point Now Available!",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21427-Jump-Point-Now-Available",
-   "date": "2026-10-30T19:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
-  },
-  {
-   "id": 21423,
-   "title": "10 From the Community",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21423-10-From-The-Community",
-   "date": "2026-10-30T19:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
-  },
-  {
-   "id": 21421,
-   "title": "This Week in Star Citizen",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21421-This-Week-In-Star-Citizen",
-   "date": "2026-10-30T19:00:00+00:00",
    "channel": "Transmission",
    "category": "Undefined",
    "series": "None"
@@ -587,58 +612,6 @@
    }
   ]
  },
- "videos": [
-  {
-   "title": "Star Citizen | December 2026 Monthly Bundle",
-   "url": "https://www.youtube.com/shorts/CVdk7MUNu7E",
-   "date": "2026-12-08T16:04:25+00:00"
-  },
-  {
-   "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
-   "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
-   "date": "2026-12-04T17:01:35+00:00"
-  },
-  {
-   "title": "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0",
-   "url": "https://www.youtube.com/watch?v=78nAhnbLvns",
-   "date": "2026-12-04T16:10:18+00:00"
-  },
-  {
-   "title": "Star Citizen | Gatac Hyūn - Ambience",
-   "url": "https://www.youtube.com/shorts/p9wzzgpZFgs",
-   "date": "2026-11-28T18:00:37+00:00"
-  },
-  {
-   "title": "Star Citizen | IAE2956 - See You Next Time",
-   "url": "https://www.youtube.com/shorts/xPOIizvcNS4",
-   "date": "2026-11-27T20:30:33+00:00"
-  },
-  {
-   "title": "Star Citizen | 10 From the Community: Professional Pursuits",
-   "url": "https://www.youtube.com/watch?v=Tho2qES1ZJ0",
-   "date": "2026-11-27T16:01:53+00:00"
-  },
-  {
-   "title": "Star Citizen | Drake Marauder - Galactic Gear",
-   "url": "https://www.youtube.com/shorts/fhqAFPXPVlc",
-   "date": "2026-11-27T16:01:22+00:00"
-  },
-  {
-   "title": "Star Citizen | Anvil Liberator - Galactic Gear",
-   "url": "https://www.youtube.com/shorts/u3jNivUlsDU",
-   "date": "2026-11-26T20:01:32+00:00"
-  },
-  {
-   "title": "Star Citizen | RSI Galaxy - Galactic Gear",
-   "url": "https://www.youtube.com/shorts/oFTXeEU-8D8",
-   "date": "2026-11-25T16:01:57+00:00"
-  },
-  {
-   "title": "Star Citizen | IAE 2956 Store Bundle & Deals",
-   "url": "https://www.youtube.com/shorts/FuRcxJs1M7A",
-   "date": "2026-11-23T18:02:01+00:00"
-  }
- ],
- "updated": "2026-12-08T20:30:24+00:00",
- "checked": "2026-12-09T05:49:08+00:00"
+ "updated": "2026-12-09T21:04:27+00:00",
+ "checked": "2026-12-09T21:04:27+00:00"
 }
