@@ -1272,7 +1272,7 @@
      "Rat's Nest"
     ],
     [
-     3900,
+     3800,
      "Baijini Point"
     ],
     [
@@ -1649,15 +1649,15 @@
     ],
     [
      140000,
-     "TDD Area 18"
-    ],
-    [
-     140000,
      "TDD New Babbage"
     ],
     [
      140000,
      "Rayari Kaltag"
+    ],
+    [
+     140000,
+     "Terra Mills"
     ]
    ]
   },
@@ -1693,11 +1693,11 @@
     ],
     [
      4500,
-     "Port Tressler"
+     "Baijini Point"
     ],
     [
-     4400,
-     "Baijini Point"
+     4500,
+     "Port Tressler"
     ],
     [
      4300,
@@ -1711,10 +1711,6 @@
   },
   "titanium": {
    "ref": [
-    [
-     9200,
-     "Starlight Service"
-    ],
     [
      8300,
      "TDD Area 18"
@@ -1730,6 +1726,10 @@
     [
      8300,
      "Ruin Station"
+    ],
+    [
+     8300,
+     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-08T20:30:27+00:00"
+ "updated": "2026-12-09T05:49:09+00:00"
 }
