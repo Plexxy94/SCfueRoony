@@ -1138,7 +1138,11 @@
   "aluminum": {
    "ref": [
     [
-     4300,
+     4000,
+     "Everus Harbor"
+    ],
+    [
+     3900,
      "Terra Gateway (Stanton)"
     ],
     [
@@ -1152,10 +1156,6 @@
     [
      3800,
      "CBD Lorville"
-    ],
-    [
-     3800,
-     "TDD Orison"
     ]
    ]
   },
@@ -1264,12 +1264,12 @@
   "copper": {
    "ref": [
     [
-     4700,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      4200,
      "Rat's Nest"
+    ],
+    [
+     4000,
+     "Terra Gateway (Stanton)"
     ],
     [
      3800,
@@ -1629,11 +1629,11 @@
     ],
     [
      2400,
-     "Seraphim"
+     "Terra Gateway (Stanton)"
     ],
     [
      2400,
-     "CBD Lorville"
+     "Seraphim"
     ]
    ]
   },
@@ -1712,6 +1712,10 @@
   "titanium": {
    "ref": [
     [
+     9200,
+     "Starlight Service"
+    ],
+    [
      8300,
      "TDD Area 18"
     ],
@@ -1726,10 +1730,6 @@
     [
      8300,
      "Ruin Station"
-    ],
-    [
-     8300,
-     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-09T21:04:28+00:00"
+ "updated": "2026-12-10T09:41:04+00:00"
 }
