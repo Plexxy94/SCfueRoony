@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-09T21:24:47+00:00",
- "threads": 17,
+ "checked": "2026-12-10T23:10:30+00:00",
+ "threads": 19,
  "errors": [],
  "hits": [
   {
@@ -57,10 +57,10 @@
    "mfr": "Roberts Space Industries",
    "msrp": 400,
    "wb": 360,
-   "from": "Constellation Mk IV Aquila",
-   "from_msrp": 315,
-   "ccu": 45,
-   "value": 85,
+   "from": "Caterpillar",
+   "from_msrp": 330,
+   "ccu": 30,
+   "value": 70,
    "saving": 40,
    "new": false
   },
@@ -69,10 +69,10 @@
    "mfr": "Gatac Manufacture",
    "msrp": 220,
    "wb": 200,
-   "from": "Sabre Comet",
-   "from_msrp": 185,
-   "ccu": 15,
-   "value": 35,
+   "from": "RAFT",
+   "from_msrp": 190,
+   "ccu": 10,
+   "value": 30,
    "saving": 20,
    "new": false
   },

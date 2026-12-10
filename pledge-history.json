@@ -3301,5 +3301,122 @@
   "sku": 19627,
   "title": "Standard Edition",
   "new": 185
+ },
+ {
+  "d": "2026-12-10",
+  "id": 24,
+  "name": "Caterpillar",
+  "k": "sku+",
+  "sku": 14892,
+  "title": "Standard Edition",
+  "new": 330
+ },
+ {
+  "d": "2026-12-10",
+  "id": 33,
+  "name": "Freelancer MIS",
+  "k": "sku+",
+  "sku": 13001,
+  "title": "Standard Edition",
+  "new": 175
+ },
+ {
+  "d": "2026-12-10",
+  "id": 101,
+  "name": "Avenger Warlock",
+  "k": "sku+",
+  "sku": 13050,
+  "title": "Standard Edition",
+  "new": 85
+ },
+ {
+  "d": "2026-12-10",
+  "id": 115,
+  "name": "Terrapin",
+  "k": "sku+",
+  "sku": 13064,
+  "title": "Standard Edition",
+  "new": 220
+ },
+ {
+  "d": "2026-12-10",
+  "id": 124,
+  "name": "Avenger Titan Renegade",
+  "k": "sku+",
+  "sku": 13051,
+  "title": "Standard Edition",
+  "new": 75
+ },
+ {
+  "d": "2026-12-10",
+  "id": 128,
+  "name": "Hurricane",
+  "k": "sku+",
+  "sku": 15980,
+  "title": "Standard Edition",
+  "new": 210
+ },
+ {
+  "d": "2026-12-10",
+  "id": 129,
+  "name": "Defender",
+  "k": "sku+",
+  "sku": 13075,
+  "title": "Standard Edition",
+  "new": 220
+ },
+ {
+  "d": "2026-12-10",
+  "id": 221,
+  "name": "Scorpius",
+  "k": "sku+",
+  "sku": 15682,
+  "title": "Standard Edition",
+  "new": 240
+ },
+ {
+  "d": "2026-12-10",
+  "id": 226,
+  "name": "RAFT",
+  "k": "sku+",
+  "sku": 18722,
+  "title": "Standard Edition",
+  "new": 190
+ },
+ {
+  "d": "2026-12-10",
+  "id": 237,
+  "name": "A1 Spirit",
+  "k": "sku+",
+  "sku": 16642,
+  "title": "Standard Edition",
+  "new": 200
+ },
+ {
+  "d": "2026-12-10",
+  "id": 259,
+  "name": "Cutter Scout",
+  "k": "sku+",
+  "sku": 16250,
+  "title": "Standard Edition",
+  "new": 50
+ },
+ {
+  "d": "2026-12-10",
+  "id": 266,
+  "name": "Cutter Rambler",
+  "k": "sku+",
+  "sku": 16567,
+  "title": "Standard Edition",
+  "new": 50
+ },
+ {
+  "d": "2026-12-10",
+  "id": 309,
+  "name": "Golem OX",
+  "k": "sku+",
+  "sku": 18668,
+  "title": "Standard Edition",
+  "new": 90
  }
 ]
