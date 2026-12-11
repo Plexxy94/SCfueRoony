@@ -1138,8 +1138,8 @@
   "aluminum": {
    "ref": [
     [
-     4000,
-     "Everus Harbor"
+     4600,
+     "Terra Gateway (Stanton)"
     ],
     [
      3800,
@@ -1155,7 +1155,7 @@
     ],
     [
      3800,
-     "Terra Gateway (Stanton)"
+     "TDD Orison"
     ]
    ]
   },
@@ -1264,10 +1264,6 @@
   "copper": {
    "ref": [
     [
-     4700,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      4200,
      "Rat's Nest"
     ],
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ],
    "raw": [
@@ -1310,12 +1310,12 @@
      "Terra Gateway (Stanton)"
     ],
     [
-     4100,
-     "Everus Harbor"
+     4000,
+     "Rod's Fuel"
     ],
     [
      4000,
-     "Rod's Fuel"
+     "Everus Harbor"
     ],
     [
      3700,
@@ -1406,16 +1406,16 @@
      "Gaslight"
     ],
     [
-     3700,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3600,
      "Rod's Fuel"
     ],
     [
      3600,
      "Megumi"
+    ],
+    [
+     3600,
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1616,6 +1616,10 @@
   "silicon": {
    "ref": [
     [
+     3000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      2800,
      "Patch City"
     ],
@@ -1626,10 +1630,6 @@
     [
      2600,
      "Rat's Nest"
-    ],
-    [
-     2400,
-     "Terra Gateway (Stanton)"
     ],
     [
      2400,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-11T03:31:40+00:00"
+ "updated": "2026-12-11T20:56:35+00:00"
 }

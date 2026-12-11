@@ -71,6 +71,15 @@
  ],
  "commlinks": [
   {
+   "id": 21463,
+   "title": "Luminalia 2956 Spirit of Tsikti Efanga Contest",
+   "url": "https://robertsspaceindustries.com/en/Luminalia-2956-Spirit-of-Tsikti-Efanga-Contest",
+   "date": "2026-12-10T16:00:00+00:00",
+   "channel": "Undefined",
+   "category": "Undefined",
+   "series": "None"
+  },
+  {
    "id": 9580976,
    "title": "Luminalia 2956: Celebrate the Glow Festival With Us!",
    "src": "Spectrum",
@@ -99,6 +108,13 @@
    "approx": true
   },
   {
+   "id": 21312,
+   "title": "December 2026 Subscriber Promotions",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
+   "date": "2026-12-04T20:56:30+00:00",
+   "approx": true
+  },
+  {
    "id": 21478,
    "title": "Behind the Ships - Ground Vehicles in Alpha 5.0",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21478-Behind-The-Ships",
@@ -117,13 +133,6 @@
    "title": "Roadmap Roundup - December 2, 2026",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026",
    "date": "2026-12-02T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21312,
-   "title": "December 2026 Subscriber Promotions",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
-   "date": "2026-12-01T18:20:58+00:00",
    "approx": true
   },
   {
@@ -626,6 +635,6 @@
    }
   ]
  },
- "updated": "2026-12-11T03:31:38+00:00",
- "checked": "2026-12-11T03:31:38+00:00"
+ "updated": "2026-12-11T20:56:32+00:00",
+ "checked": "2026-12-11T20:56:32+00:00"
 }
