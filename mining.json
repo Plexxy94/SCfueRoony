@@ -1114,14 +1114,6 @@
   "agricium": {
    "ref": [
     [
-     12000,
-     "ARC-L4"
-    ],
-    [
-     11000,
-     "ARC-L3"
-    ],
-    [
      10000,
      "TDD Area 18"
     ],
@@ -1132,6 +1124,14 @@
     [
      10000,
      "CBD Lorville"
+    ],
+    [
+     10000,
+     "Rod's Fuel"
+    ],
+    [
+     10000,
+     "HUR-L3"
     ]
    ]
   },
@@ -1142,10 +1142,6 @@
      "Everus Harbor"
     ],
     [
-     3900,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3800,
      "TDD Area 18"
     ],
@@ -1156,6 +1152,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "Terra Gateway (Stanton)"
     ]
    ]
   },
@@ -1186,10 +1186,6 @@
   "beryl": {
    "ref": [
     [
-     23000,
-     "HUR-L3"
-    ],
-    [
      22000,
      "HUR-L1"
     ],
@@ -1202,8 +1198,12 @@
      "Endgame"
     ],
     [
+     21000,
+     "HUR-L4"
+    ],
+    [
      20000,
-     "TDD Area 18"
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1264,19 +1264,19 @@
   "copper": {
    "ref": [
     [
-     4200,
-     "Rat's Nest"
+     4700,
+     "Terra Gateway (Stanton)"
     ],
     [
-     4000,
-     "Terra Gateway (Stanton)"
+     4200,
+     "Rat's Nest"
     ],
     [
      3800,
      "Baijini Point"
     ],
     [
-     3700,
+     3780,
      "TDD Area 18"
     ],
     [
@@ -1378,10 +1378,6 @@
      "TDD New Babbage"
     ],
     [
-     4867,
-     "ARC-L4"
-    ],
-    [
      4800,
      "TDD Area 18"
     ],
@@ -1392,6 +1388,10 @@
     [
      4800,
      "TDD Orison"
+    ],
+    [
+     4800,
+     "CRU-L1"
     ]
    ]
   },
@@ -1406,16 +1406,16 @@
      "Gaslight"
     ],
     [
+     3700,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3600,
      "Rod's Fuel"
     ],
     [
      3600,
      "Megumi"
-    ],
-    [
-     3600,
-     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1716,6 +1716,10 @@
      "Starlight Service"
     ],
     [
+     8400,
+     "ARC-L3"
+    ],
+    [
      8300,
      "TDD Area 18"
     ],
@@ -1726,10 +1730,6 @@
     [
      8300,
      "CBD Lorville"
-    ],
-    [
-     8300,
-     "Ruin Station"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-10T09:41:04+00:00"
+ "updated": "2026-12-11T03:31:40+00:00"
 }

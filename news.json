@@ -19,6 +19,11 @@
  },
  "videos": [
   {
+   "title": "Star Citizen | Luminalia 2956",
+   "url": "https://www.youtube.com/shorts/t2vzPgc8UfM",
+   "date": "2026-12-10T16:14:01+00:00"
+  },
+  {
    "title": "Star Citizen | December 2026 Monthly Bundle",
    "url": "https://www.youtube.com/shorts/CVdk7MUNu7E",
    "date": "2026-12-08T16:04:25+00:00"
@@ -62,14 +67,23 @@
    "title": "Star Citizen | RSI Galaxy - Galactic Gear",
    "url": "https://www.youtube.com/shorts/oFTXeEU-8D8",
    "date": "2026-11-25T16:01:57+00:00"
-  },
-  {
-   "title": "Star Citizen | IAE 2956 Store Bundle & Deals",
-   "url": "https://www.youtube.com/shorts/FuRcxJs1M7A",
-   "date": "2026-11-23T18:02:01+00:00"
   }
  ],
  "commlinks": [
+  {
+   "id": 9580976,
+   "title": "Luminalia 2956: Celebrate the Glow Festival With Us!",
+   "src": "Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/luminalia-2956-celebrate-the-glow-festival-with-us",
+   "date": "2026-12-10T15:58:00+00:00"
+  },
+  {
+   "id": 21461,
+   "title": "Luminalia 2956 - Glow & Behold",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21461-Luminalia-2956",
+   "date": "2026-12-10T15:31:36+00:00",
+   "approx": true
+  },
   {
    "id": 20943,
    "title": "Monthly Store Bundle 2026",
@@ -146,6 +160,13 @@
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21393-IAE-2956-Best-In-Show",
    "date": "2026-11-25T16:08:41+00:00",
    "approx": true
+  },
+  {
+   "id": 9579806,
+   "title": "Spectrum Redesign: Phase 3 Now Live",
+   "src": "Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/spectrum-redesign-phase-3-now-live",
+   "date": "2026-11-25T11:05:03+00:00"
   },
   {
    "id": 21462,
@@ -270,13 +291,6 @@
    "id": 21407,
    "title": "IAE 2956 Drake Interplanetary",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21407-IAE-2956-Drake-Interplanetary",
-   "date": "2026-11-20T19:58:33+00:00",
-   "approx": true
-  },
-  {
-   "id": 21345,
-   "title": "Drake Marauder - Welcome to the Gun Show",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21345-Drake-Marauder",
    "date": "2026-11-20T19:58:33+00:00",
    "approx": true
   },
@@ -612,6 +626,6 @@
    }
   ]
  },
- "updated": "2026-12-09T21:04:27+00:00",
- "checked": "2026-12-10T09:41:03+00:00"
+ "updated": "2026-12-11T03:31:38+00:00",
+ "checked": "2026-12-11T03:31:38+00:00"
 }
