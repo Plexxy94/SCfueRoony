@@ -1131,16 +1131,12 @@
     ],
     [
      10000,
-     "HUR-L3"
+     "ARC-L3"
     ]
    ]
   },
   "aluminum": {
    "ref": [
-    [
-     4600,
-     "Terra Gateway (Stanton)"
-    ],
     [
      3800,
      "TDD Area 18"
@@ -1152,6 +1148,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "Terra Gateway (Stanton)"
     ],
     [
      3800,
@@ -1268,7 +1268,11 @@
      "Rat's Nest"
     ],
     [
-     3800,
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3900,
      "Baijini Point"
     ],
     [
@@ -1278,10 +1282,6 @@
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "CBD Lorville"
     ]
    ],
    "raw": [
@@ -1398,10 +1398,6 @@
   "iron": {
    "ref": [
     [
-     3900,
-     "Endgame"
-    ],
-    [
      3800,
      "Gaslight"
     ],
@@ -1416,6 +1412,10 @@
     [
      3600,
      "Dudley & Daughters"
+    ],
+    [
+     3500,
+     "PSS Delta"
     ]
    ],
    "raw": [
@@ -1460,16 +1460,16 @@
      "Dudley & Daughters"
     ],
     [
+     9000,
+     "TDD Orison"
+    ],
+    [
      8900,
      "CBD Lorville"
     ],
     [
      8700,
      "Ruin Station"
-    ],
-    [
-     8700,
-     "Patch City"
     ]
    ]
   },
@@ -1477,15 +1477,15 @@
    "ref": [
     [
      51000,
-     "TDD Orison"
-    ],
-    [
-     51000,
      "TDD New Babbage"
     ],
     [
      51000,
      "TDD Area 18"
+    ],
+    [
+     50000,
+     "TDD Orison"
     ],
     [
      46000,
@@ -1616,10 +1616,6 @@
   "silicon": {
    "ref": [
     [
-     3000,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      2800,
      "Patch City"
     ],
@@ -1634,6 +1630,10 @@
     [
      2400,
      "Seraphim"
+    ],
+    [
+     2400,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1664,6 +1664,10 @@
   "taranite": {
    "ref": [
     [
+     29000,
+     "TDD Orison"
+    ],
+    [
      28000,
      "TDD New Babbage"
     ],
@@ -1678,10 +1682,6 @@
     [
      27000,
      "CBD Lorville"
-    ],
-    [
-     27000,
-     "TDD Orison"
     ]
    ]
   },
@@ -1716,10 +1716,6 @@
      "Starlight Service"
     ],
     [
-     8400,
-     "ARC-L3"
-    ],
-    [
      8300,
      "TDD Area 18"
     ],
@@ -1730,6 +1726,10 @@
     [
      8300,
      "CBD Lorville"
+    ],
+    [
+     8300,
+     "Ruin Station"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-11T20:56:35+00:00"
+ "updated": "2026-12-12T11:10:05+00:00"
 }
