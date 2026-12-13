@@ -1114,6 +1114,10 @@
   "agricium": {
    "ref": [
     [
+     12000,
+     "ARC-L4"
+    ],
+    [
      10000,
      "TDD Area 18"
     ],
@@ -1124,10 +1128,6 @@
     [
      10000,
      "CBD Lorville"
-    ],
-    [
-     10000,
-     "Rod's Fuel"
     ],
     [
      10000,
@@ -1139,7 +1139,7 @@
    "ref": [
     [
      4000,
-     "Everus Harbor"
+     "Port Tressler"
     ],
     [
      3800,
@@ -1155,7 +1155,7 @@
     ],
     [
      3800,
-     "Terra Gateway (Stanton)"
+     "Dudley & Daughters"
     ]
    ]
   },
@@ -1186,8 +1186,12 @@
   "beryl": {
    "ref": [
     [
-     21000,
-     "Rod's Fuel"
+     23000,
+     "HUR-L3"
+    ],
+    [
+     22000,
+     "HUR-L5"
     ],
     [
      21000,
@@ -1200,17 +1204,13 @@
     [
      20000,
      "TDD New Babbage"
-    ],
-    [
-     20000,
-     "CBD Lorville"
     ]
    ]
   },
   "bexalite": {
    "ref": [
     [
-     35000,
+     33000,
      "Sacren's Plot"
     ],
     [
@@ -1218,16 +1218,16 @@
      "The Golden Riviera"
     ],
     [
-     31000,
-     "Rat's Nest"
-    ],
-    [
-     30000,
-     "Rod's Fuel"
-    ],
-    [
      30000,
      "Patch City"
+    ],
+    [
+     30000,
+     "Endgame"
+    ],
+    [
+     30000,
+     "Jackson's Swap"
     ]
    ]
   },
@@ -1268,20 +1268,20 @@
      "Rat's Nest"
     ],
     [
-     4000,
+     3900,
      "Terra Gateway (Stanton)"
     ],
     [
-     3800,
+     3900,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
+     3900,
      "Baijini Point"
     ],
     [
      3780,
      "TDD Area 18"
-    ],
-    [
-     3700,
-     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1303,6 +1303,10 @@
    "ref": [
     [
      4400,
+     "Rod's Fuel"
+    ],
+    [
+     4400,
      "Orbituary"
     ],
     [
@@ -1312,10 +1316,6 @@
     [
      4100,
      "Everus Harbor"
-    ],
-    [
-     4000,
-     "Rod's Fuel"
     ],
     [
      3700,
@@ -1374,6 +1374,14 @@
   "hephaestanite": {
    "ref": [
     [
+     5800,
+     "CRU-L4"
+    ],
+    [
+     5100,
+     "TDD New Babbage"
+    ],
+    [
      4800,
      "TDD Area 18"
     ],
@@ -1384,14 +1392,6 @@
     [
      4800,
      "TDD Orison"
-    ],
-    [
-     4800,
-     "CRU-L1"
-    ],
-    [
-     4800,
-     "CRU-L5"
     ]
    ]
   },
@@ -1411,11 +1411,11 @@
     ],
     [
      3600,
-     "Dudley & Daughters"
+     "Endgame"
     ],
     [
-     3500,
-     "PSS Delta"
+     3600,
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1456,20 +1456,20 @@
      "Rod's Fuel"
     ],
     [
-     9200,
+     8900,
      "Dudley & Daughters"
     ],
     [
-     9000,
+     8800,
      "TDD Orison"
-    ],
-    [
-     8900,
-     "CBD Lorville"
     ],
     [
      8700,
      "Ruin Station"
+    ],
+    [
+     8700,
+     "Patch City"
     ]
    ]
   },
@@ -1477,15 +1477,15 @@
    "ref": [
     [
      51000,
+     "TDD Orison"
+    ],
+    [
+     51000,
      "TDD New Babbage"
     ],
     [
      51000,
      "TDD Area 18"
-    ],
-    [
-     50000,
-     "TDD Orison"
     ],
     [
      46000,
@@ -1524,6 +1524,14 @@
   "quartz": {
    "ref": [
     [
+     5400,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
+     5300,
+     "Nyx Gateway (Stanton)"
+    ],
+    [
      4900,
      "Stanton Gateway (Pyro)"
     ],
@@ -1534,19 +1542,15 @@
     [
      4600,
      "Patch City"
-    ],
-    [
-     4400,
-     "TDD Area 18"
-    ],
-    [
-     4400,
-     "TDD New Babbage"
     ]
    ]
   },
   "riccite": {
    "ref": [
+    [
+     91000,
+     "ArcCorp 141"
+    ],
     [
      89000,
      "ArcCorp 157"
@@ -1556,16 +1560,12 @@
      "Ashland"
     ],
     [
+     77000,
+     "Levski"
+    ],
+    [
      74000,
      "The Golden Riviera"
-    ],
-    [
-     74000,
-     "Sacren's Plot"
-    ],
-    [
-     71000,
-     "Levski"
     ]
    ]
   },
@@ -1616,7 +1616,7 @@
   "silicon": {
    "ref": [
     [
-     2800,
+     2900,
      "Patch City"
     ],
     [
@@ -1664,12 +1664,12 @@
   "taranite": {
    "ref": [
     [
-     29000,
-     "TDD Orison"
+     28000,
+     "TDD New Babbage"
     ],
     [
      28000,
-     "TDD New Babbage"
+     "TDD Orison"
     ],
     [
      28000,
@@ -1712,8 +1712,8 @@
   "titanium": {
    "ref": [
     [
-     9200,
-     "Starlight Service"
+     10000,
+     "Megumi"
     ],
     [
      8300,
@@ -1721,15 +1721,15 @@
     ],
     [
      8300,
-     "TDD New Babbage"
-    ],
-    [
-     8300,
      "CBD Lorville"
     ],
     [
      8300,
-     "Ruin Station"
+     "Checkmate"
+    ],
+    [
+     8300,
+     "Rod's Fuel"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-13T02:57:22+00:00"
+ "updated": "2026-12-13T17:48:18+00:00"
 }

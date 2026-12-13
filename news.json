@@ -330,13 +330,6 @@
    "src": "Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/intergalactic-aerospace-expo-2956-save-the-date",
    "date": "2026-11-06T15:40:00+00:00"
-  },
-  {
-   "id": 9575799,
-   "title": "RSI Launcher 2.19.2 Release Notes",
-   "src": "Spectrum",
-   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/rsi-launcher-2-19-1-release-notes",
-   "date": "2026-11-03T15:00:00+00:00"
   }
  ],
  "exec": {
@@ -626,6 +619,6 @@
    }
   ]
  },
- "updated": "2026-12-13T02:57:21+00:00",
- "checked": "2026-12-13T02:57:21+00:00"
+ "updated": "2026-12-13T17:48:15+00:00",
+ "checked": "2026-12-13T17:48:15+00:00"
 }
