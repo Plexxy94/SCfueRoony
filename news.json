@@ -337,15 +337,6 @@
    "src": "Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/rsi-launcher-2-19-1-release-notes",
    "date": "2026-11-03T15:00:00+00:00"
-  },
-  {
-   "id": 21431,
-   "title": "This Week in Star Citizen",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21431-This-Week-In-Star-Citizen",
-   "date": "2026-11-02T20:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
   }
  ],
  "exec": {
@@ -635,6 +626,6 @@
    }
   ]
  },
- "updated": "2026-12-11T20:56:32+00:00",
- "checked": "2026-12-12T11:10:03+00:00"
+ "updated": "2026-12-13T02:57:21+00:00",
+ "checked": "2026-12-13T02:57:21+00:00"
 }

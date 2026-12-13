@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4000,
+     "Everus Harbor"
+    ],
+    [
      3800,
      "TDD Area 18"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "Terra Gateway (Stanton)"
-    ],
-    [
-     3800,
-     "TDD Orison"
     ]
    ]
   },
@@ -1186,10 +1186,6 @@
   "beryl": {
    "ref": [
     [
-     22000,
-     "HUR-L1"
-    ],
-    [
      21000,
      "Rod's Fuel"
     ],
@@ -1204,6 +1200,10 @@
     [
      20000,
      "TDD New Babbage"
+    ],
+    [
+     20000,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1272,7 +1272,7 @@
      "Terra Gateway (Stanton)"
     ],
     [
-     3900,
+     3800,
      "Baijini Point"
     ],
     [
@@ -1310,12 +1310,12 @@
      "Terra Gateway (Stanton)"
     ],
     [
-     4000,
-     "Rod's Fuel"
+     4100,
+     "Everus Harbor"
     ],
     [
      4000,
-     "Everus Harbor"
+     "Rod's Fuel"
     ],
     [
      3700,
@@ -1374,10 +1374,6 @@
   "hephaestanite": {
    "ref": [
     [
-     5200,
-     "TDD New Babbage"
-    ],
-    [
      4800,
      "TDD Area 18"
     ],
@@ -1392,6 +1388,10 @@
     [
      4800,
      "CRU-L1"
+    ],
+    [
+     4800,
+     "CRU-L5"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-12T11:10:05+00:00"
+ "updated": "2026-12-13T02:57:22+00:00"
 }
