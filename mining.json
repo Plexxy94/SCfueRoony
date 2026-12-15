@@ -1138,11 +1138,7 @@
   "aluminum": {
    "ref": [
     [
-     4300,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     4000,
+     4200,
      "Port Tressler"
     ],
     [
@@ -1156,6 +1152,10 @@
     [
      3800,
      "TDD New Babbage"
+    ],
+    [
+     3800,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1195,15 +1195,15 @@
     ],
     [
      22000,
+     "HUR-L1"
+    ],
+    [
+     22000,
      "HUR-L4"
     ],
     [
      22000,
      "HUR-L5"
-    ],
-    [
-     21000,
-     "Endgame"
     ]
    ]
   },
@@ -1264,16 +1264,12 @@
   "copper": {
    "ref": [
     [
-     4000,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     3900,
+     4200,
      "Pyro Gateway (Stanton)"
     ],
     [
-     3900,
-     "Baijini Point"
+     4100,
+     "Terra Gateway (Stanton)"
     ],
     [
      3700,
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ],
    "raw": [
@@ -1310,16 +1310,16 @@
      "Rod's Fuel"
     ],
     [
-     4000,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1374,16 +1374,16 @@
   "hephaestanite": {
    "ref": [
     [
-     5500,
-     "MIC-L4"
-    ],
-    [
      4800,
      "TDD Area 18"
     ],
     [
      4800,
      "CBD Lorville"
+    ],
+    [
+     4800,
+     "CRU-L4"
     ],
     [
      4800,
@@ -1398,11 +1398,7 @@
   "iron": {
    "ref": [
     [
-     3900,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     3700,
+     3800,
      "Gaslight"
     ],
     [
@@ -1416,6 +1412,10 @@
     [
      3600,
      "Endgame"
+    ],
+    [
+     3600,
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1452,8 +1452,8 @@
   "laranite": {
    "ref": [
     [
-     8900,
-     "Dudley & Daughters"
+     9000,
+     "CBD Lorville"
     ],
     [
      8800,
@@ -1645,10 +1645,6 @@
     ],
     [
      140000,
-     "CBD Lorville"
-    ],
-    [
-     140000,
      "TDD Area 18"
     ],
     [
@@ -1658,6 +1654,10 @@
     [
      140000,
      "Rayari Kaltag"
+    ],
+    [
+     140000,
+     "Terra Mills"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-14T07:57:34+00:00"
+ "updated": "2026-12-15T05:12:20+00:00"
 }
