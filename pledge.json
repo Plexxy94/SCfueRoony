@@ -1,4 +1,4 @@
-{"updated": "2026-12-10T23:10:30+00:00", "ships": [
+{"updated": "2026-12-15T02:14:56+00:00", "ships": [
 {"id":1,"name":"Aurora Mk I ES","mfr":"Roberts Space Industries","msrp":20,"fly":true,"skus":[]},
 {"id":3,"name":"Aurora Mk I LX","mfr":"Roberts Space Industries","msrp":35,"fly":true,"skus":[]},
 {"id":4,"name":"Aurora Mk I MR","mfr":"Roberts Space Industries","msrp":30,"fly":true,"skus":[]},
@@ -61,7 +61,7 @@
 {"id":101,"name":"Avenger Warlock","mfr":"Aegis Dynamics","msrp":85,"fly":true,"skus":[{"id":13050,"title":"Standard Edition","price":85,"wb":false}]},
 {"id":102,"name":"Avenger Titan","mfr":"Aegis Dynamics","msrp":60,"fly":true,"skus":[{"id":16029,"title":"Standard Edition","price":60,"wb":false}]},
 {"id":103,"name":"Crucible","mfr":"Anvil Aerospace","msrp":350,"fly":false,"skus":[]},
-{"id":104,"name":"P-72 Archimedes","mfr":"Kruger Intergalactic","msrp":35,"fly":true,"skus":[]},
+{"id":104,"name":"P-72 Archimedes","mfr":"Kruger Intergalactic","msrp":35,"fly":true,"skus":[{"id":13054,"title":"Standard Edition","price":35,"wb":false}]},
 {"id":105,"name":"Reliant Mako","mfr":"MISC","msrp":95,"fly":true,"skus":[]},
 {"id":106,"name":"Reliant Sen","mfr":"MISC","msrp":85,"fly":true,"skus":[]},
 {"id":107,"name":"Reliant Tana","mfr":"MISC","msrp":75,"fly":true,"skus":[]},
@@ -156,7 +156,7 @@
 {"id":219,"name":"ROC-DS","mfr":"Greycat Industrial","msrp":75,"fly":true,"skus":[{"id":14183,"title":"Standard Edition","price":75,"wb":false}]},
 {"id":221,"name":"Scorpius","mfr":"Roberts Space Industries","msrp":240,"fly":true,"skus":[{"id":15682,"title":"Standard Edition","price":240,"wb":false}]},
 {"id":222,"name":"Railen","mfr":"Gatac Manufacture","msrp":400,"fly":true,"skus":[]},
-{"id":223,"name":"400i","mfr":"Origin Jumpworks","msrp":250,"fly":true,"skus":[]},
+{"id":223,"name":"400i","mfr":"Origin Jumpworks","msrp":250,"fly":true,"skus":[{"id":14744,"title":"Standard Edition","price":250,"wb":false}]},
 {"id":224,"name":"Liberator","mfr":"Anvil Aerospace","msrp":600,"fly":true,"skus":[{"id":19764,"title":"Standard Edition","price":600,"wb":false},{"id":19766,"title":"Warbond Edition","price":525,"wb":true}]},
 {"id":225,"name":"Spartan","mfr":"Anvil Aerospace","msrp":80,"fly":true,"skus":[]},
 {"id":226,"name":"RAFT","mfr":"Argo Astronautics","msrp":190,"fly":true,"skus":[{"id":18722,"title":"Standard Edition","price":190,"wb":false}]},

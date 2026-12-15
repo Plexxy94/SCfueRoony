@@ -3418,5 +3418,23 @@
   "sku": 18668,
   "title": "Standard Edition",
   "new": 90
+ },
+ {
+  "d": "2026-12-15",
+  "id": 104,
+  "name": "P-72 Archimedes",
+  "k": "sku+",
+  "sku": 13054,
+  "title": "Standard Edition",
+  "new": 35
+ },
+ {
+  "d": "2026-12-15",
+  "id": 223,
+  "name": "400i",
+  "k": "sku+",
+  "sku": 14744,
+  "title": "Standard Edition",
+  "new": 250
  }
 ]
