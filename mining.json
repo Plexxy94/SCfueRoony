@@ -1138,12 +1138,12 @@
   "aluminum": {
    "ref": [
     [
-     4100,
-     "Port Tressler"
+     4300,
+     "Terra Gateway (Stanton)"
     ],
     [
-     4000,
-     "Terra Gateway (Stanton)"
+     4100,
+     "Port Tressler"
     ],
     [
      3800,
@@ -1306,16 +1306,16 @@
      "Orbituary"
     ],
     [
-     4100,
-     "Everus Harbor"
-    ],
-    [
-     4000,
+     4300,
      "Rod's Fuel"
     ],
     [
-     4000,
+     4100,
      "Terra Gateway (Stanton)"
+    ],
+    [
+     4100,
+     "Everus Harbor"
     ],
     [
      3700,
@@ -1330,6 +1330,10 @@
      "HUR-L1"
     ],
     [
+     8200,
+     "Rod's Fuel"
+    ],
+    [
      7700,
      "TDD New Babbage"
     ],
@@ -1340,10 +1344,6 @@
     [
      7700,
      "Pickers Field"
-    ],
-    [
-     7700,
-     "Rappel"
     ]
    ]
   },
@@ -1374,6 +1374,10 @@
   "hephaestanite": {
    "ref": [
     [
+     5400,
+     "TDD New Babbage"
+    ],
+    [
      4900,
      "CRU-L4"
     ],
@@ -1388,10 +1392,6 @@
     [
      4800,
      "TDD Orison"
-    ],
-    [
-     4800,
-     "CRU-L1"
     ]
    ]
   },
@@ -1452,8 +1452,16 @@
   "laranite": {
    "ref": [
     [
-     10000,
-     "HUR-L2"
+     9700,
+     "Rod's Fuel"
+    ],
+    [
+     9200,
+     "Stanton Gateway (Nyx)"
+    ],
+    [
+     9100,
+     "TDD New Babbage"
     ],
     [
      9000,
@@ -1462,14 +1470,6 @@
     [
      8800,
      "TDD Orison"
-    ],
-    [
-     8700,
-     "Ruin Station"
-    ],
-    [
-     8700,
-     "Patch City"
     ]
    ]
   },
@@ -1665,6 +1665,10 @@
    "ref": [
     [
      28000,
+     "TDD New Babbage"
+    ],
+    [
+     28000,
      "TDD Orison"
     ],
     [
@@ -1674,10 +1678,6 @@
     [
      27000,
      "TDD Area 18"
-    ],
-    [
-     27000,
-     "TDD New Babbage"
     ],
     [
      27000,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-16T12:29:21+00:00"
+ "updated": "2026-12-16T21:46:02+00:00"
 }
