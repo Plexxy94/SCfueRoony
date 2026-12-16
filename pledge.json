@@ -1,4 +1,4 @@
-{"updated": "2026-12-15T02:14:56+00:00", "ships": [
+{"updated": "2026-12-16T17:25:27+00:00", "ships": [
 {"id":1,"name":"Aurora Mk I ES","mfr":"Roberts Space Industries","msrp":20,"fly":true,"skus":[]},
 {"id":3,"name":"Aurora Mk I LX","mfr":"Roberts Space Industries","msrp":35,"fly":true,"skus":[]},
 {"id":4,"name":"Aurora Mk I MR","mfr":"Roberts Space Industries","msrp":30,"fly":true,"skus":[]},
@@ -242,5 +242,6 @@
 {"id":327,"name":"ATLS IKTI Akuma","mfr":"Argo Astronautics","msrp":50,"fly":true,"skus":[]},
 {"id":328,"name":"Sabre Raven EX","mfr":"Aegis Dynamics","msrp":185,"fly":true,"skus":[{"id":19627,"title":"Standard Edition","price":185,"wb":false}]},
 {"id":329,"name":"Marauder","mfr":"Drake Interplanetary","msrp":150,"fly":true,"skus":[{"id":19753,"title":"Standard Edition","price":150,"wb":false},{"id":19759,"title":"Warbond Edition","price":135,"wb":true}]},
-{"id":330,"name":"Hyūn","mfr":"Gatac Manufacture","msrp":220,"fly":true,"skus":[{"id":19904,"title":"Standard Edition","price":220,"wb":false},{"id":19910,"title":"Warbond Edition","price":200,"wb":true}]}
+{"id":330,"name":"Hyūn","mfr":"Gatac Manufacture","msrp":220,"fly":true,"skus":[{"id":19904,"title":"Standard Edition","price":220,"wb":false},{"id":19910,"title":"Warbond Edition","price":200,"wb":true}]},
+{"id":331,"name":"M60","mfr":"Origin Jumpworks","msrp":110,"fly":false,"skus":[{"id":19939,"title":"Standard Edition","price":110,"wb":false}]}
 ]}
