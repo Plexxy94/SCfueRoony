@@ -1131,15 +1131,15 @@
     ],
     [
      10000,
-     "HUR-L3"
+     "TDD Orison"
     ]
    ]
   },
   "aluminum": {
    "ref": [
     [
-     4200,
-     "Port Tressler"
+     4000,
+     "Terra Gateway (Stanton)"
     ],
     [
      3900,
@@ -1190,10 +1190,6 @@
      "Rod's Fuel"
     ],
     [
-     23000,
-     "HUR-L3"
-    ],
-    [
      22000,
      "HUR-L1"
     ],
@@ -1204,6 +1200,10 @@
     [
      22000,
      "HUR-L5"
+    ],
+    [
+     21000,
+     "Endgame"
     ]
    ]
   },
@@ -1264,14 +1264,6 @@
   "copper": {
    "ref": [
     [
-     4200,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
-     4100,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3700,
      "TDD Area 18"
     ],
@@ -1281,7 +1273,15 @@
     ],
     [
      3700,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3700,
      "CBD Lorville"
+    ],
+    [
+     3700,
+     "Patch City"
     ]
    ],
    "raw": [
@@ -1310,16 +1310,16 @@
      "Rod's Fuel"
     ],
     [
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1383,15 +1383,15 @@
     ],
     [
      4800,
-     "CRU-L4"
-    ],
-    [
-     4800,
      "TDD Orison"
     ],
     [
      4800,
-     "CRU-L1"
+     "CRU-L5"
+    ],
+    [
+     4800,
+     "ARC-L5"
     ]
    ]
   },
@@ -1524,6 +1524,10 @@
   "quartz": {
    "ref": [
     [
+     5200,
+     "Nyx Gateway (Stanton)"
+    ],
+    [
      4900,
      "Stanton Gateway (Pyro)"
     ],
@@ -1538,10 +1542,6 @@
     [
      4400,
      "TDD Area 18"
-    ],
-    [
-     4400,
-     "TDD New Babbage"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-15T05:12:20+00:00"
+ "updated": "2026-12-16T01:14:21+00:00"
 }
