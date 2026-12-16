@@ -1114,6 +1114,10 @@
   "agricium": {
    "ref": [
     [
+     12000,
+     "ARC-L4"
+    ],
+    [
      10000,
      "TDD Area 18"
     ],
@@ -1127,10 +1131,6 @@
     ],
     [
      10000,
-     "ARC-L3"
-    ],
-    [
-     10000,
      "TDD Orison"
     ]
    ]
@@ -1138,12 +1138,12 @@
   "aluminum": {
    "ref": [
     [
-     4000,
-     "Terra Gateway (Stanton)"
+     4100,
+     "Port Tressler"
     ],
     [
-     3900,
-     "Everus Harbor"
+     4000,
+     "Terra Gateway (Stanton)"
     ],
     [
      3800,
@@ -1306,6 +1306,10 @@
      "Orbituary"
     ],
     [
+     4100,
+     "Everus Harbor"
+    ],
+    [
      4000,
      "Rod's Fuel"
     ],
@@ -1316,15 +1320,15 @@
     [
      3700,
      "TDD Area 18"
-    ],
-    [
-     3700,
-     "TDD New Babbage"
     ]
    ]
   },
   "diamond": {
    "ref": [
+    [
+     9200,
+     "HUR-L1"
+    ],
     [
      7700,
      "TDD New Babbage"
@@ -1340,10 +1344,6 @@
     [
      7700,
      "Rappel"
-    ],
-    [
-     7700,
-     "Dunboro"
     ]
    ]
   },
@@ -1374,6 +1374,10 @@
   "hephaestanite": {
    "ref": [
     [
+     4900,
+     "CRU-L4"
+    ],
+    [
      4800,
      "TDD Area 18"
     ],
@@ -1387,11 +1391,7 @@
     ],
     [
      4800,
-     "CRU-L5"
-    ],
-    [
-     4800,
-     "ARC-L5"
+     "CRU-L1"
     ]
    ]
   },
@@ -1452,6 +1452,10 @@
   "laranite": {
    "ref": [
     [
+     10000,
+     "HUR-L2"
+    ],
+    [
      9000,
      "CBD Lorville"
     ],
@@ -1466,10 +1470,6 @@
     [
      8700,
      "Patch City"
-    ],
-    [
-     8700,
-     "Starlight Service"
     ]
    ]
   },
@@ -1524,12 +1524,12 @@
   "quartz": {
    "ref": [
     [
-     5200,
-     "Nyx Gateway (Stanton)"
+     5500,
+     "Stanton Gateway (Pyro)"
     ],
     [
-     4900,
-     "Stanton Gateway (Pyro)"
+     5500,
+     "Pyro Gateway (Stanton)"
     ],
     [
      4700,
@@ -1540,8 +1540,8 @@
      "Patch City"
     ],
     [
-     4400,
-     "TDD Area 18"
+     4600,
+     "Nyx Gateway (Stanton)"
     ]
    ]
   },
@@ -1552,7 +1552,7 @@
      "ArcCorp 141"
     ],
     [
-     89000,
+     91000,
      "ArcCorp 157"
     ],
     [
@@ -1616,6 +1616,10 @@
   "silicon": {
    "ref": [
     [
+     3100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      2900,
      "Patch City"
     ],
@@ -1630,18 +1634,14 @@
     [
      2400,
      "Seraphim"
-    ],
-    [
-     2400,
-     "CBD Lorville"
     ]
    ]
   },
   "stileron": {
    "ref": [
     [
-     150000,
-     "Deakins Research"
+     140000,
+     "CBD Lorville"
     ],
     [
      140000,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-16T01:14:21+00:00"
+ "updated": "2026-12-16T12:29:21+00:00"
 }
