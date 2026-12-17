@@ -1142,10 +1142,6 @@
      "Terra Gateway (Stanton)"
     ],
     [
-     4100,
-     "Port Tressler"
-    ],
-    [
      3800,
      "TDD Area 18"
     ],
@@ -1156,6 +1152,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "TDD Orison"
     ]
    ]
   },
@@ -1272,16 +1272,16 @@
      "Rod's Fuel"
     ],
     [
+     4400,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
      4200,
      "Rat's Nest"
     ],
     [
      3700,
      "TDD Area 18"
-    ],
-    [
-     3700,
-     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1469,7 +1469,7 @@
     ],
     [
      8800,
-     "TDD Orison"
+     "Dudley & Daughters"
     ]
    ]
   },
@@ -1528,12 +1528,12 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     5500,
-     "Pyro Gateway (Stanton)"
+     4700,
+     "Seraphim"
     ],
     [
      4700,
-     "Seraphim"
+     "Pyro Gateway (Stanton)"
     ],
     [
      4600,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-17T16:37:42+00:00"
+ "updated": "2026-12-17T21:15:22+00:00"
 }
