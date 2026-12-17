@@ -99,6 +99,13 @@
    "approx": true
   },
   {
+   "id": 21487,
+   "title": "Roadmap Roundup - December 16, 2026",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026",
+   "date": "2026-12-16T12:00:00+00:00",
+   "approx": true
+  },
+  {
    "id": 21488,
    "title": "This Week in Star Citizen - December 14, 2026",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21488-This-Week-In-Star-Citizen",
@@ -280,13 +287,6 @@
    "title": "Roadmap Roundup - November 18, 2026",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21455-Roadmap-Roundup-November-18-2026",
    "date": "2026-11-18T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21403,
-   "title": "IAE 2956 Grey's Market",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21403-IAE-2956-Greys-Market",
-   "date": "2026-11-16T01:14:18+00:00",
    "approx": true
   },
   {
@@ -619,6 +619,6 @@
    }
   ]
  },
- "updated": "2026-12-16T21:45:56+00:00",
- "checked": "2026-12-16T21:45:56+00:00"
+ "updated": "2026-12-17T02:28:11+00:00",
+ "checked": "2026-12-17T02:28:11+00:00"
 }
