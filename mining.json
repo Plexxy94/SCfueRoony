@@ -1210,6 +1210,10 @@
   "bexalite": {
    "ref": [
     [
+     34000,
+     "Rat's Nest"
+    ],
+    [
      33000,
      "Sacren's Plot"
     ],
@@ -1224,10 +1228,6 @@
     [
      30000,
      "Patch City"
-    ],
-    [
-     30000,
-     "Jackson's Swap"
     ]
    ]
   },
@@ -1272,16 +1272,16 @@
      "Rod's Fuel"
     ],
     [
+     4200,
+     "Rat's Nest"
+    ],
+    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "CBD Lorville"
     ]
    ],
    "raw": [
@@ -1303,11 +1303,11 @@
    "ref": [
     [
      4400,
-     "Orbituary"
+     "Rod's Fuel"
     ],
     [
-     4300,
-     "Rod's Fuel"
+     4400,
+     "Orbituary"
     ],
     [
      4100,
@@ -1456,10 +1456,6 @@
      "HUR-L2"
     ],
     [
-     9700,
-     "Rod's Fuel"
-    ],
-    [
      9200,
      "Stanton Gateway (Nyx)"
     ],
@@ -1470,6 +1466,10 @@
     [
      9000,
      "CBD Lorville"
+    ],
+    [
+     8800,
+     "TDD Orison"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-17T09:54:12+00:00"
+ "updated": "2026-12-17T16:37:42+00:00"
 }
