@@ -1118,6 +1118,10 @@
      "ARC-L4"
     ],
     [
+     11000,
+     "Rod's Fuel"
+    ],
+    [
      10000,
      "TDD Area 18"
     ],
@@ -1128,10 +1132,6 @@
     [
      10000,
      "CBD Lorville"
-    ],
-    [
-     10000,
-     "TDD Orison"
     ]
    ]
   },
@@ -1210,10 +1210,6 @@
   "bexalite": {
    "ref": [
     [
-     34000,
-     "Rat's Nest"
-    ],
-    [
      33000,
      "Sacren's Plot"
     ],
@@ -1228,6 +1224,10 @@
     [
      30000,
      "Patch City"
+    ],
+    [
+     30000,
+     "Jackson's Swap"
     ]
    ]
   },
@@ -1264,6 +1264,14 @@
   "copper": {
    "ref": [
     [
+     4700,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     4700,
+     "Rod's Fuel"
+    ],
+    [
      3700,
      "TDD Area 18"
     ],
@@ -1273,15 +1281,7 @@
     ],
     [
      3700,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     3700,
      "CBD Lorville"
-    ],
-    [
-     3700,
-     "Patch City"
     ]
    ],
    "raw": [
@@ -1452,6 +1452,10 @@
   "laranite": {
    "ref": [
     [
+     10000,
+     "HUR-L2"
+    ],
+    [
      9700,
      "Rod's Fuel"
     ],
@@ -1466,10 +1470,6 @@
     [
      9000,
      "CBD Lorville"
-    ],
-    [
-     8800,
-     "TDD Orison"
     ]
    ]
   },
@@ -1616,10 +1616,6 @@
   "silicon": {
    "ref": [
     [
-     3100,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      2900,
      "Patch City"
     ],
@@ -1634,6 +1630,10 @@
     [
      2400,
      "Seraphim"
+    ],
+    [
+     2400,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1725,11 +1725,11 @@
     ],
     [
      8300,
-     "CBD Lorville"
+     "Checkmate"
     ],
     [
      8300,
-     "Checkmate"
+     "Rod's Fuel"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-16T21:46:02+00:00"
+ "updated": "2026-12-17T09:54:12+00:00"
 }
