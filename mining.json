@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4200,
+     "Everus Harbor"
+    ],
+    [
      3800,
      "TDD Area 18"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "TDD Orison"
-    ],
-    [
-     3800,
-     "Stanton Gateway (Nyx)"
     ]
    ]
   },
@@ -1268,6 +1268,10 @@
      "Rod's Fuel"
     ],
     [
+     4400,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      4200,
      "Rat's Nest"
     ],
@@ -1278,10 +1282,6 @@
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "CBD Lorville"
     ]
    ],
    "raw": [
@@ -1310,7 +1310,7 @@
      "Orbituary"
     ],
     [
-     4100,
+     4000,
      "Everus Harbor"
     ],
     [
@@ -1398,10 +1398,6 @@
   "iron": {
    "ref": [
     [
-     4000,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3800,
      "Gaslight"
     ],
@@ -1416,6 +1412,10 @@
     [
      3600,
      "Endgame"
+    ],
+    [
+     3600,
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1628,12 +1628,12 @@
      "Rat's Nest"
     ],
     [
-     2600,
-     "Terra Gateway (Stanton)"
+     2400,
+     "Seraphim"
     ],
     [
      2400,
-     "Seraphim"
+     "CBD Lorville"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-18T18:56:39+00:00"
+ "updated": "2026-12-18T22:49:42+00:00"
 }
