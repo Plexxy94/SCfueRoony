@@ -1114,10 +1114,6 @@
   "agricium": {
    "ref": [
     [
-     12000,
-     "ARC-L4"
-    ],
-    [
      11000,
      "Rod's Fuel"
     ],
@@ -1132,15 +1128,15 @@
     [
      10000,
      "CBD Lorville"
+    ],
+    [
+     10000,
+     "TDD Orison"
     ]
    ]
   },
   "aluminum": {
    "ref": [
-    [
-     4300,
-     "Terra Gateway (Stanton)"
-    ],
     [
      3800,
      "TDD Area 18"
@@ -1156,6 +1152,10 @@
     [
      3800,
      "TDD Orison"
+    ],
+    [
+     3800,
+     "Stanton Gateway (Nyx)"
     ]
    ]
   },
@@ -1265,10 +1265,6 @@
    "ref": [
     [
      4700,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     4700,
      "Rod's Fuel"
     ],
     [
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD Area 18"
+    ],
+    [
+     3700,
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1311,11 +1311,11 @@
     ],
     [
      4100,
-     "Terra Gateway (Stanton)"
+     "Everus Harbor"
     ],
     [
-     4100,
-     "Everus Harbor"
+     3800,
+     "Terra Gateway (Stanton)"
     ],
     [
      3700,
@@ -1374,12 +1374,12 @@
   "hephaestanite": {
    "ref": [
     [
-     5400,
-     "TDD New Babbage"
+     5500,
+     "CRU-L4"
     ],
     [
-     4900,
-     "CRU-L4"
+     5400,
+     "TDD New Babbage"
     ],
     [
      4800,
@@ -1398,6 +1398,10 @@
   "iron": {
    "ref": [
     [
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3800,
      "Gaslight"
     ],
@@ -1412,10 +1416,6 @@
     [
      3600,
      "Endgame"
-    ],
-    [
-     3600,
-     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1528,6 +1528,10 @@
      "Stanton Gateway (Pyro)"
     ],
     [
+     5500,
+     "Nyx Gateway (Stanton)"
+    ],
+    [
      4700,
      "Seraphim"
     ],
@@ -1538,10 +1542,6 @@
     [
      4600,
      "Patch City"
-    ],
-    [
-     4600,
-     "Nyx Gateway (Stanton)"
     ]
    ]
   },
@@ -1628,12 +1628,12 @@
      "Rat's Nest"
     ],
     [
-     2400,
-     "Seraphim"
+     2600,
+     "Terra Gateway (Stanton)"
     ],
     [
      2400,
-     "CBD Lorville"
+     "Seraphim"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-17T21:15:22+00:00"
+ "updated": "2026-12-18T00:45:19+00:00"
 }
