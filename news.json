@@ -71,6 +71,20 @@
  ],
  "commlinks": [
   {
+   "id": 21495,
+   "title": "Jump Point Now Available! - ISSUE: 14 06 - It’s Beginning to Look Like Luminalia",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21495-Jump-Point-Now-Available",
+   "date": "2026-12-18T18:00:37+00:00",
+   "approx": true
+  },
+  {
+   "id": 21500,
+   "title": "Introducing Telemetry & StarDeck",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21500-Introducing-Telemetry-StarDeck",
+   "date": "2026-12-18T16:56:37+00:00",
+   "approx": true
+  },
+  {
    "id": 21493,
    "title": "Behind the Ships - Origin M60",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21493-Behind-The-Ships",
@@ -227,13 +241,6 @@
    "date": "2026-11-22T16:00:00+00:00"
   },
   {
-   "id": 21455,
-   "title": "Roadmap Roundup - November 18, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21455-Roadmap-Roundup-November-18-2026",
-   "date": "2026-11-18T12:00:00+00:00",
-   "approx": true
-  },
-  {
    "id": 21462,
    "title": "Behind the Ships - Gatac Hyūn",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21462-Behind-The-Ships",
@@ -244,13 +251,6 @@
    "id": 21448,
    "title": "Q&A: IAE 2956 New Ships",
    "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships",
-   "date": "2026-11-17T21:15:20+00:00",
-   "approx": true
-  },
-  {
-   "id": 21402,
-   "title": "IAE 2956 MISC",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21402-IAE-2956-MISC",
    "date": "2026-11-17T21:15:20+00:00",
    "approx": true
   },
@@ -619,6 +619,6 @@
    }
   ]
  },
- "updated": "2026-12-17T21:15:21+00:00",
- "checked": "2026-12-18T13:55:23+00:00"
+ "updated": "2026-12-18T18:56:38+00:00",
+ "checked": "2026-12-18T18:56:38+00:00"
 }

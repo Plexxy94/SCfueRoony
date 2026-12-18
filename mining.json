@@ -1194,16 +1194,16 @@
      "HUR-L1"
     ],
     [
-     22000,
-     "HUR-L4"
-    ],
-    [
-     22000,
-     "HUR-L5"
+     21000,
+     "Endgame"
     ],
     [
      21000,
-     "Endgame"
+     "HUR-L5"
+    ],
+    [
+     20000,
+     "TDD Area 18"
     ]
    ]
   },
@@ -1268,10 +1268,6 @@
      "Rod's Fuel"
     ],
     [
-     4400,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
      4200,
      "Rat's Nest"
     ],
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ],
    "raw": [
@@ -1326,10 +1326,6 @@
   "diamond": {
    "ref": [
     [
-     9200,
-     "HUR-L1"
-    ],
-    [
      8200,
      "Rod's Fuel"
     ],
@@ -1344,6 +1340,10 @@
     [
      7700,
      "Pickers Field"
+    ],
+    [
+     7700,
+     "Rappel"
     ]
    ]
   },
@@ -1528,7 +1528,7 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     5500,
+     4900,
      "Nyx Gateway (Stanton)"
     ],
     [
@@ -1536,12 +1536,12 @@
      "Seraphim"
     ],
     [
-     4700,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
      4600,
      "Patch City"
+    ],
+    [
+     4400,
+     "TDD Area 18"
     ]
    ]
   },
@@ -1560,7 +1560,7 @@
      "Ashland"
     ],
     [
-     75000,
+     77000,
      "Levski"
     ],
     [
@@ -1640,7 +1640,7 @@
   "stileron": {
    "ref": [
     [
-     150000,
+     160000,
      "Levski"
     ],
     [
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-18T13:55:24+00:00"
+ "updated": "2026-12-18T18:56:39+00:00"
 }
