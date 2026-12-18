@@ -1131,7 +1131,7 @@
     ],
     [
      10000,
-     "TDD Orison"
+     "HUR-L4"
     ]
    ]
   },
@@ -1452,10 +1452,6 @@
   "laranite": {
    "ref": [
     [
-     10000,
-     "HUR-L2"
-    ],
-    [
      9200,
      "Stanton Gateway (Nyx)"
     ],
@@ -1464,12 +1460,16 @@
      "TDD New Babbage"
     ],
     [
-     9000,
-     "CBD Lorville"
+     8800,
+     "Dudley & Daughters"
     ],
     [
      8800,
-     "Dudley & Daughters"
+     "TDD Orison"
+    ],
+    [
+     8700,
+     "Ruin Station"
     ]
    ]
   },
@@ -1560,12 +1560,12 @@
      "Ashland"
     ],
     [
-     74000,
-     "The Golden Riviera"
+     75000,
+     "Levski"
     ],
     [
      74000,
-     "Sacren's Plot"
+     "The Golden Riviera"
     ]
    ]
   },
@@ -1640,6 +1640,10 @@
   "stileron": {
    "ref": [
     [
+     150000,
+     "Levski"
+    ],
+    [
      140000,
      "CBD Lorville"
     ],
@@ -1654,10 +1658,6 @@
     [
      140000,
      "Rayari Kaltag"
-    ],
-    [
-     140000,
-     "Terra Mills"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-18T00:45:19+00:00"
+ "updated": "2026-12-18T06:37:51+00:00"
 }
