@@ -17,58 +17,6 @@
   ],
   "url": "https://status.robertsspaceindustries.com/"
  },
- "videos": [
-  {
-   "title": "Star Citizen | Behind the Ships - Origin M60",
-   "url": "https://www.youtube.com/shorts/n_H1aXoPPkk",
-   "date": "2026-12-16T18:00:40+00:00"
-  },
-  {
-   "title": "Star Citizen | Origin M60",
-   "url": "https://www.youtube.com/shorts/a-bs-KjlaYM",
-   "date": "2026-12-16T17:01:19+00:00"
-  },
-  {
-   "title": "Star Citizen | Behind the Ships: Origin M60",
-   "url": "https://www.youtube.com/watch?v=tA_WeaJbqmg",
-   "date": "2026-12-16T17:00:16+00:00"
-  },
-  {
-   "title": "Star Citizen | Luminalia 2956",
-   "url": "https://www.youtube.com/shorts/t2vzPgc8UfM",
-   "date": "2026-12-10T16:14:01+00:00"
-  },
-  {
-   "title": "Star Citizen | December 2026 Monthly Bundle",
-   "url": "https://www.youtube.com/shorts/CVdk7MUNu7E",
-   "date": "2026-12-08T16:04:25+00:00"
-  },
-  {
-   "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
-   "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
-   "date": "2026-12-04T17:01:35+00:00"
-  },
-  {
-   "title": "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0",
-   "url": "https://www.youtube.com/watch?v=78nAhnbLvns",
-   "date": "2026-12-04T16:10:18+00:00"
-  },
-  {
-   "title": "Star Citizen | Gatac Hyūn - Ambience",
-   "url": "https://www.youtube.com/shorts/p9wzzgpZFgs",
-   "date": "2026-11-28T18:00:37+00:00"
-  },
-  {
-   "title": "Star Citizen | IAE2956 - See You Next Time",
-   "url": "https://www.youtube.com/shorts/xPOIizvcNS4",
-   "date": "2026-11-27T20:30:33+00:00"
-  },
-  {
-   "title": "Star Citizen | 10 From the Community: Professional Pursuits",
-   "url": "https://www.youtube.com/watch?v=Tho2qES1ZJ0",
-   "date": "2026-11-27T16:01:53+00:00"
-  }
- ],
  "commlinks": [
   {
    "id": 21495,
@@ -344,9 +292,9 @@
   "src": "contestedzonetimers.com"
  },
  "issues": {
-  "title": "Star Citizen Alpha 4.10.3 Known Issues",
-  "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360056254754-Star-Citizen-Alpha-4-10-3-Known-Issues",
-  "updated": "2026-11-12T17:58:33Z",
+  "title": "Star Citizen Alpha 5.0 Known Issues",
+  "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360056254754-Star-Citizen-Alpha-5-0-Known-Issues",
+  "updated": "2026-12-19T04:51:06Z",
   "cats": [
    {
     "name": "Technical Issues",
@@ -357,17 +305,6 @@
       "wa": true
      },
      {
-      "t": "Player Loses Mouse and Game Interactivity",
-      "id": "h_01KXKK2E0FZ5GR96EAJ3KM2XSV",
-      "wa": false,
-      "new": true
-     },
-     {
-      "t": "Error 41013",
-      "id": "h_01KACAV7QC8GEQKCCRYAKPKAGW",
-      "wa": true
-     },
-     {
       "t": "Error 41070",
       "id": "h_01M1CWYG8P826MYG8RSMV31DGR",
       "wa": true
@@ -375,8 +312,7 @@
      {
       "t": "Error 19k, 30k, 60k, and infinite loading issues",
       "id": "h_01K7Y7B66MC77MADBQV6F62S8N",
-      "wa": true,
-      "new": true
+      "wa": true
      },
      {
       "t": "Potential Vulkan Issues",
@@ -394,15 +330,38 @@
     "name": "Ship Issues",
     "items": [
      {
-      "t": "890 Jumps Can Lose Ability to Interact With Everything",
-      "id": "h_01M789CDE8JG50G78VZCTX0ZQX",
+      "t": "Getting a Ship is \"Too Heavy\" Message",
+      "id": "h_01MA2W9KJ6C5TPJ283V2Q9KB92",
       "wa": true
+     },
+     {
+      "t": "A Gravlev Vehicle Will Rise Into the Air After Exiting",
+      "id": "h_01MA2WVYK5TGEXTX65YG9WSTER",
+      "wa": true,
+      "new": true
+     },
+     {
+      "t": "Quantum Travel Sometimes Routes Through a Star",
+      "id": "h_01MA2XJYYVCD872HCVG6QVNJB0",
+      "wa": true,
+      "new": true
+     },
+     {
+      "t": "Unable to Quantum Travel to Orbital Markers",
+      "id": "h_01MA2Z57GAQ3DXP9AK3R9DY79D",
+      "wa": false,
+      "new": true
+     },
+     {
+      "t": "Power Pip Allocation is Not Remembered When the Ship is Powered Off",
+      "id": "h_01MA315B5DPKKMDGRD71FT5G9A",
+      "wa": false,
+      "new": true
      },
      {
       "t": "Cargo Grids in Ground Vehicles Are Not Functioning Properly",
       "id": "h_01M789XWHDV5G87D6BE6EJWFTV",
-      "wa": false,
-      "new": true
+      "wa": false
      },
      {
       "t": "Docked Ships Inside Another Ship Despawn After a Bed Log",
@@ -413,8 +372,7 @@
      {
       "t": "Quantum Snares and Dampeners Are Absent From the Vehicle Console",
       "id": "h_01KXH76HJN253CXVW2862G6E32",
-      "wa": true,
-      "new": true
+      "wa": true
      },
      {
       "t": "Rental Ships Are Not Showing in ASOP Terminals",
@@ -450,11 +408,6 @@
       "t": "Ships are Unable to Activate the Quantum Interdiction Device",
       "id": "h_01JY48J7B3K0WV5YT1629QDYHR",
       "wa": false
-     },
-     {
-      "t": "Hull-A is Spawning with Cargo Spindles Partially Extended",
-      "id": "h_01J65AXB6QHNB6NVMPZSNE6QZT",
-      "wa": true
      }
     ]
    },
@@ -465,12 +418,6 @@
       "t": "Some ASOP Terminals Do Not Show \"Deliver\" Options",
       "id": "h_01M0JGF2XRJE77SKXENNFCT7WS",
       "wa": true
-     },
-     {
-      "t": "Players Get Stuck If they Jump Over Railings at Levski",
-      "id": "h_01KRGQGGNATJYF08C0S55ANMYS",
-      "wa": true,
-      "new": true
      },
      {
       "t": "Storing a Ship Results in an Error at Area18",
@@ -548,11 +495,6 @@
       "wa": true
      },
      {
-      "t": "Unexplained Asphyxiation or Encumbrance and Movement Issues",
-      "id": "h_01KACAV7QC8VKXYDFEKENB199W",
-      "wa": true
-     },
-     {
       "t": "Items Vanish when Swapping Armor via Looting",
       "id": "h_01K0D4M9TGM687DA326PDS0642",
       "wa": false
@@ -583,12 +525,12 @@
       "wa": false
      },
      {
-      "t": "No Tresspass Warning when Accessing an Underground Facility",
+      "t": "No Trespass Warning when Accessing an Underground Facility",
       "id": "h_01HWX8FMYJJVT2VJT0Y90GME74",
       "wa": true
      },
      {
-      "t": "Mission Targets for the \"Repel Raid on Orision\" Mission are not Spawning",
+      "t": "Mission Targets for the \"Repel Raid on Orison\" Mission are not Spawning",
       "id": "h_01HX9JBRSK5TF4PVG1QQS17QE7",
       "wa": false
      }
@@ -598,9 +540,9 @@
     "name": "Arena Commander",
     "items": [
      {
-      "t": "Certain Ships Cannot Allocate Power to Thrusters",
-      "id": "h_01M4BW2QZKMM6S2XQPXZK8XWD7",
-      "wa": false
+      "t": "Players That Exited a Vehicle Cannot Respawn",
+      "id": "h_01MA2ZNRJSGSHXC1ZEMVGGVQR1",
+      "wa": true
      },
      {
       "t": "Several Loadout Options are Missing",
@@ -626,6 +568,58 @@
    }
   ]
  },
- "updated": "2026-12-19T02:14:15+00:00",
- "checked": "2026-12-19T02:14:15+00:00"
+ "videos": [
+  {
+   "title": "Star Citizen | Behind the Ships - Origin M60",
+   "url": "https://www.youtube.com/shorts/n_H1aXoPPkk",
+   "date": "2026-12-16T18:00:40+00:00"
+  },
+  {
+   "title": "Star Citizen | Origin M60",
+   "url": "https://www.youtube.com/shorts/a-bs-KjlaYM",
+   "date": "2026-12-16T17:01:19+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind the Ships: Origin M60",
+   "url": "https://www.youtube.com/watch?v=tA_WeaJbqmg",
+   "date": "2026-12-16T17:00:16+00:00"
+  },
+  {
+   "title": "Star Citizen | Luminalia 2956",
+   "url": "https://www.youtube.com/shorts/t2vzPgc8UfM",
+   "date": "2026-12-10T16:14:01+00:00"
+  },
+  {
+   "title": "Star Citizen | December 2026 Monthly Bundle",
+   "url": "https://www.youtube.com/shorts/CVdk7MUNu7E",
+   "date": "2026-12-08T16:04:25+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
+   "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
+   "date": "2026-12-04T17:01:35+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0",
+   "url": "https://www.youtube.com/watch?v=78nAhnbLvns",
+   "date": "2026-12-04T16:10:18+00:00"
+  },
+  {
+   "title": "Star Citizen | Gatac Hyūn - Ambience",
+   "url": "https://www.youtube.com/shorts/p9wzzgpZFgs",
+   "date": "2026-11-28T18:00:37+00:00"
+  },
+  {
+   "title": "Star Citizen | IAE2956 - See You Next Time",
+   "url": "https://www.youtube.com/shorts/xPOIizvcNS4",
+   "date": "2026-11-27T20:30:33+00:00"
+  },
+  {
+   "title": "Star Citizen | 10 From the Community: Professional Pursuits",
+   "url": "https://www.youtube.com/watch?v=Tho2qES1ZJ0",
+   "date": "2026-11-27T16:01:53+00:00"
+  }
+ ],
+ "updated": "2026-12-19T07:59:24+00:00",
+ "checked": "2026-12-19T07:59:24+00:00"
 }
