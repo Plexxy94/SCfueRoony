@@ -1,4 +1,4 @@
-{"updated": "2026-12-18T13:03:02+00:00", "ships": [
+{"updated": "2026-12-19T12:33:43+00:00", "ships": [
 {"id":1,"name":"Aurora Mk I ES","mfr":"Roberts Space Industries","msrp":20,"fly":true,"skus":[]},
 {"id":3,"name":"Aurora Mk I LX","mfr":"Roberts Space Industries","msrp":35,"fly":true,"skus":[]},
 {"id":4,"name":"Aurora Mk I MR","mfr":"Roberts Space Industries","msrp":30,"fly":true,"skus":[]},
@@ -70,8 +70,6 @@
 {"id":110,"name":"Buccaneer","mfr":"Drake Interplanetary","msrp":110,"fly":true,"skus":[]},
 {"id":111,"name":"Dragonfly Yellowjacket","mfr":"Drake Interplanetary","msrp":40,"fly":true,"skus":[]},
 {"id":112,"name":"Dragonfly Black","mfr":"Drake Interplanetary","msrp":40,"fly":true,"skus":[{"id":13060,"title":"Standard Edition","price":40,"wb":false}]},
-{"id":113,"name":"MPUV Personnel","mfr":"Argo Astronautics","msrp":40,"fly":true,"skus":[]},
-{"id":114,"name":"MPUV Cargo","mfr":"Argo Astronautics","msrp":35,"fly":true,"skus":[]},
 {"id":115,"name":"Terrapin","mfr":"Anvil Aerospace","msrp":220,"fly":true,"skus":[{"id":13064,"title":"Standard Edition","price":220,"wb":false}]},
 {"id":116,"name":"Polaris","mfr":"Roberts Space Industries","msrp":975,"fly":true,"skus":[]},
 {"id":117,"name":"Prowler","mfr":"Esperia","msrp":440,"fly":true,"skus":[]},
@@ -128,8 +126,6 @@
 {"id":181,"name":"Ranger TR","mfr":"Tumbril","msrp":40,"fly":false,"skus":[]},
 {"id":182,"name":"Ranger CV","mfr":"Tumbril","msrp":35,"fly":false,"skus":[]},
 {"id":183,"name":"HM6 Ballista","mfr":"Anvil Aerospace","msrp":140,"fly":true,"skus":[{"id":13118,"title":"Standard Edition","price":140,"wb":false}]},
-{"id":184,"name":"Anvil Ballista Snowblind","mfr":"Anvil Aerospace","msrp":140,"fly":true,"skus":[]},
-{"id":185,"name":"Anvil Ballista Dunestalker","mfr":"Anvil Aerospace","msrp":140,"fly":true,"skus":[]},
 {"id":186,"name":"Nautilus","mfr":"Aegis Dynamics","msrp":725,"fly":false,"skus":[]},
 {"id":187,"name":"Nautilus Solstice Edition","mfr":"Aegis Dynamics","msrp":725,"fly":false,"skus":[]},
 {"id":188,"name":"Gladius Pirate Edition","mfr":"Aegis Dynamics","msrp":110,"fly":true,"skus":[]},
@@ -189,7 +185,7 @@
 {"id":265,"name":"Syulen","mfr":"Gatac Manufacture","msrp":70,"fly":true,"skus":[{"id":16421,"title":"Standard Edition","price":70,"wb":false}]},
 {"id":266,"name":"Cutter Rambler","mfr":"Drake Interplanetary","msrp":50,"fly":true,"skus":[{"id":16567,"title":"Standard Edition","price":50,"wb":false}]},
 {"id":267,"name":"Sabre Firebird","mfr":"Aegis Dynamics","msrp":185,"fly":true,"skus":[{"id":16994,"title":"Standard Edition","price":185,"wb":false}]},
-{"id":268,"name":"MPUV Tractor","mfr":"Argo Astronautics","msrp":40,"fly":true,"skus":[]},
+{"id":268,"name":"MPUV","mfr":"Argo Astronautics","msrp":40,"fly":true,"skus":[]},
 {"id":270,"name":"F7C Hornet Mk II","mfr":"Anvil Aerospace","msrp":175,"fly":true,"skus":[{"id":16810,"title":"Standard Edition","price":175,"wb":false}]},
 {"id":271,"name":"Pulse","mfr":"Mirai","msrp":30,"fly":true,"skus":[{"id":16833,"title":"Standard Edition","price":30,"wb":false}]},
 {"id":272,"name":"Pulse LX","mfr":"Mirai","msrp":30,"fly":true,"skus":[{"id":16837,"title":"Standard Edition","price":30,"wb":false}]},
